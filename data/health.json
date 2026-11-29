@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-22T09:46:34+00:00",
+ "generated_at": "2026-11-29T09:52:30+00:00",
  "model": "qwen2.5:3b",
  "venues_scanned": 22,
- "show_count": 30,
+ "show_count": 26,
  "unreachable": [
+  "colnaghi",
   "zwirner",
-  "christies",
-  "guggenheim",
-  "armory",
+  "sculpturecenter",
   "morgan",
   "pioneer-works",
-  "moma"
+  "moma",
+  "sothebys"
  ],
- "needs_check": 7,
- "minutes": 1.5,
+ "needs_check": 3,
+ "minutes": 2.4,
  "venues": [
   {
    "venue": "The Met Fifth Avenue",
@@ -31,19 +31,19 @@
    "venue": "Whitney Museum of American Art",
    "id": "whitney",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 2,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Colnaghi New York",
    "id": "colnaghi",
-   "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
-   "shows": 1,
-   "changed": false
+   "status": "no_shows_found",
+   "notes": [],
+   "shows": 0,
+   "changed": true
   },
   {
    "venue": "David Zwirner",
@@ -59,37 +59,41 @@
   {
    "venue": "SculptureCenter",
    "id": "sculpturecenter",
-   "status": "ok",
+   "status": "no_shows_found",
    "notes": [
-    "page unchanged since last scan; reused results"
+    "https://www.sculpture-center.org/: little text, retried in browser"
    ],
-   "shows": 3,
-   "changed": false
+   "shows": 0,
+   "changed": true
   },
   {
    "venue": "Christie's Rockefeller Center",
    "id": "christies",
-   "status": "no_shows_found",
-   "notes": [],
+   "status": "ok",
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 0,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "The Frick Collection",
    "id": "frick",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 2,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Solomon R. Guggenheim Museum",
    "id": "guggenheim",
-   "status": "no_shows_found",
+   "status": "ok",
    "notes": [
     "https://www.guggenheim.org/exhibitions: little text, retried in browser"
    ],
-   "shows": 0,
+   "shows": 3,
    "changed": true
   },
   {
@@ -97,11 +101,10 @@
    "id": "forum",
    "status": "ok",
    "notes": [
-    "https://www.forumgallery.com/exhibitions/: little text, retried in browser",
-    "page unchanged since last scan; reused results"
+    "https://www.forumgallery.com/exhibitions/: little text, retried in browser"
    ],
    "shows": 1,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "Gagosian",
@@ -128,10 +131,12 @@
   {
    "venue": "Park Avenue Armory",
    "id": "armory",
-   "status": "no_shows_found",
-   "notes": [],
+   "status": "ok",
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 0,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "The Morgan Library & Museum",
@@ -229,12 +234,10 @@
   {
    "venue": "Sotheby's (Breuer Building)",
    "id": "sothebys",
-   "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
-   "shows": 3,
-   "changed": false
+   "status": "no_shows_found",
+   "notes": [],
+   "shows": 0,
+   "changed": true
   }
  ]
 }
