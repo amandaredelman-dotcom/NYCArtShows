@@ -8,7 +8,7 @@
   "summary": "About 180 works on how 19th-century Europe pictured the Middle East, hanging Gérôme, Delacroix and Ingres beside Islamic objects and the Ottoman painter Osman Hamdi Bey.",
   "url": "https://www.metmuseum.org/exhibitions/orientalism-between-fact-and-fantasy",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "met--krasner-and-pollock-past-continuous",
@@ -19,7 +19,7 @@
   "summary": "More than 120 paintings, works on paper and ephemera following Lee Krasner and Jackson Pollock side by side, each on their own terms.",
   "url": "https://www.metmuseum.org/exhibitions/krasner-and-pollock-past-continuous",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "morgan--rembrandts-lions",
@@ -30,7 +30,7 @@
   "summary": "Drawings, etchings and paintings tracing migrants, exiles and refugees in Rembrandt’s Amsterdam and in his art.",
   "url": "https://www.themorgan.org/exhibitions/rembrandts-lions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "morgan--johan-tobias-sergel",
@@ -41,7 +41,7 @@
   "summary": "The first major show outside Europe for the Swedish sculptor: marble, terracotta and drawings, with works by friends including Fuseli and Romney.",
   "url": "https://www.themorgan.org/exhibitions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "moma--brancusi-the-artist-and-his-studio",
@@ -52,18 +52,18 @@
   "summary": "Constantin Brancusi’s sculpture seen through the studio where he made, arranged and photographed it.",
   "url": "https://www.moma.org/calendar/exhibitions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "moma--the-surrealist-book",
   "venue_id": "moma",
-  "title": "The Surrealist Book",
+  "title": "The Surrealist Book: Tomorrow Lives in Mirrors",
   "start_date": "2026-10-04",
   "end_date": "2027-01-23",
   "summary": "Artists’ books, prints and publications from the Surrealist movement.",
   "url": "https://www.moma.org/calendar/exhibitions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "brooklyn-museum--art-of-manga",
@@ -74,7 +74,7 @@
   "summary": "About 600 original drawings in the first large exhibition in the Americas to treat manga as an art form.",
   "url": "https://www.brooklynmuseum.org/exhibitions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "brooklyn-museum--manga-before-manga",
@@ -85,7 +85,7 @@
   "summary": "Twenty-one works from the museum’s Japanese collection showing where manga’s visual language came from.",
   "url": "https://www.brooklynmuseum.org/exhibitions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "brooklyn-museum--hopi-kachina-dolls",
@@ -96,18 +96,18 @@
   "summary": "The kachina doll tradition seen from the perspective of the Hopi girls who receive them.",
   "url": "https://www.brooklynmuseum.org/exhibitions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "brooklyn-museum--iris-van-herpen",
   "venue_id": "brooklyn-museum",
   "title": "Iris van Herpen: Sculpting the Senses",
-  "start_date": null,
+  "start_date": "2026-05-16",
   "end_date": "2026-12-06",
   "summary": "The Dutch designer’s first major New York exhibition: couture that behaves like sculpture.",
   "url": "https://brooklynmuseum.org/exhibitions/iris-van-herpen",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "zwirner--yoshitomo-nara",
@@ -118,7 +118,7 @@
   "summary": "Nara’s first solo show with the gallery and his return to New York after nearly a decade, across both Chelsea spaces.",
   "url": "https://www.davidzwirner.com/exhibitions",
   "source": "web",
-  "checked": "2026-11-20"
+  "checked": "2026-11-29"
  },
  {
   "id": "sothebys--masters-week-2027",
@@ -129,9 +129,628 @@
   "summary": "Free public viewing of Old Master paintings, drawings and sculpture before the winter sales.",
   "url": "https://www.sothebys.com/en/series/masters-week",
   "source": "web",
-  "checked": "2026-11-20",
+  "checked": "2026-11-29",
   "tba": "Late Jan–early Feb 2027",
   "start_hint": "2027-01-29"
+ },
+ {
+  "id": "met--costume-art",
+  "venue_id": "met",
+  "title": "Costume Art",
+  "start_date": null,
+  "end_date": "2027-01-10",
+  "summary": "The Costume Institute pairs garments from its collection with artworks from across the museum to explore how clothing and the body relate.",
+  "url": "https://www.metmuseum.org/exhibitions/costume-art",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--designing-the-gilded-age-drawings-from-the-studios-of-louis-c-tiffany",
+  "venue_id": "met",
+  "title": "Designing the Gilded Age: Drawings from the Studios of Louis C. Tiffany",
+  "start_date": null,
+  "end_date": "2027-02-07",
+  "summary": "Nearly 120 watercolor design drawings showing how Tiffany’s studios worked out stained glass, lamps and interiors.",
+  "url": "https://www.metmuseum.org/exhibitions/designing-the-gilded-age-drawings-from-the-studios-of-louis-c-tiffany",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--marketing-the-gilded-age-advertising-publications-from-the-studios-of-louis-c-tiffany",
+  "venue_id": "met",
+  "title": "Marketing the Gilded Age: Advertising Publications from the Studios of Louis C. Tiffany",
+  "start_date": null,
+  "end_date": "2027-02-16",
+  "summary": "A small Watson Library display of the pamphlets Tiffany’s studios used to promote the firm, 1896–1922.",
+  "url": "https://www.metmuseum.org/exhibitions/marketing-the-gilded-age-advertising-publications-from-the-studios-of-louis-c-tiffany",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--the-genesis-facade-commission-liu-wei-speculation",
+  "venue_id": "met",
+  "title": "The Genesis Facade Commission: Liu Wei, Speculation",
+  "start_date": null,
+  "end_date": "2027-06-08",
+  "summary": "Four large sculptures by Liu Wei installed in the niches of the Met’s Fifth Avenue facade.",
+  "url": "https://www.metmuseum.org/exhibitions/the-genesis-facade-commission-liu-wei",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--christmas-tree-and-neapolitan-baroque-creche",
+  "venue_id": "met",
+  "title": "Christmas Tree and Neapolitan Baroque Crèche",
+  "start_date": null,
+  "end_date": "2027-01-06",
+  "summary": "The Met’s annual holiday tree hung with an 18th-century Neapolitan crèche of carved and dressed figures.",
+  "url": "https://www.metmuseum.org/exhibitions/christmas-tree-and-neapolitan-baroque-creche-2026",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--a-long-shadow-postwar-japan-through-the-lens",
+  "venue_id": "met",
+  "title": "A Long Shadow: Postwar Japan Through the Lens",
+  "start_date": null,
+  "end_date": "2027-05-02",
+  "summary": "Postwar Japanese photography recording a society in transition.",
+  "url": "https://www.metmuseum.org/exhibitions/a-long-shadow-postwar-japan-through-the-lens",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--tapa-art-of-the-gift-in-polynesia",
+  "venue_id": "met",
+  "title": "Tapa: Art of the Gift in Polynesia",
+  "start_date": "2026-11-02",
+  "end_date": "2027-12-12",
+  "summary": "Thirteen bark-cloth works from Fiji, Samoa, Futuna and Niue, shown as instruments of diplomacy and exchange.",
+  "url": "https://www.metmuseum.org/exhibitions/tapa-art-of-the-gift-in-polynesia",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--there-are-no-words-si-lewens-parade",
+  "venue_id": "met",
+  "title": "There Are No Words: Si Lewen’s Parade",
+  "start_date": null,
+  "end_date": "2027-01-05",
+  "summary": "Sixty-three drawings by Si Lewen that form a wordless sequence about war and memory.",
+  "url": "https://www.metmuseum.org/exhibitions/there-are-no-words-si-lewens-parade",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--david-hartt-peripheries",
+  "venue_id": "met",
+  "title": "David Hartt: Peripheries",
+  "start_date": null,
+  "end_date": "2027-02-07",
+  "summary": "A two-screen LED installation in which David Hartt reworks John Vanderlyn’s panorama of Versailles.",
+  "url": "https://www.metmuseum.org/exhibitions/david-hartt-peripheries",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--chasing-clouds",
+  "venue_id": "met",
+  "title": "Chasing Clouds",
+  "start_date": null,
+  "end_date": "2027-02-28",
+  "summary": "Clouds as seen by painters, meteorologists and photographers from the early 1800s to Stieglitz’s Equivalents.",
+  "url": "https://www.metmuseum.org/exhibitions/chasing-clouds",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--a-kings-carpet-louis-xiv-and-the-savonnerie",
+  "venue_id": "met",
+  "title": "A King’s Carpet: Louis XIV and the Savonnerie",
+  "start_date": null,
+  "end_date": "2028-03-05",
+  "summary": "The Met’s three carpets from Louis XIV’s Savonnerie commission and the story of their making and dispersal.",
+  "url": "https://www.metmuseum.org/exhibitions/a-kings-carpet-louis-xiv-and-the-savonnerie",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--rediscovering-della-robbia-at-the-met",
+  "venue_id": "met",
+  "title": "Rediscovering Della Robbia at The Met",
+  "start_date": null,
+  "end_date": "2028-01-17",
+  "summary": "Twelve glazed terracottas by three generations of the Della Robbia family, including a newly reassembled altarpiece.",
+  "url": "https://www.metmuseum.org/exhibitions/rediscovering-della-robbia-at-the-met",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--cottage-industry-the-val-kill-furniture-shop",
+  "venue_id": "met",
+  "title": "Cottage Industry: The Val-Kill Furniture Shop",
+  "start_date": null,
+  "end_date": "2027-05-09",
+  "summary": "A centennial look at the furniture workshop Eleanor Roosevelt co-founded in 1926, with the colonial pieces it adapted.",
+  "url": "https://www.metmuseum.org/exhibitions/cottage-industry-the-val-kill-furniture-shop",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--city-of-memory-nanjing-in-the-seventeenth-century",
+  "venue_id": "met",
+  "title": "City of Memory: Nanjing in the Seventeenth Century",
+  "start_date": null,
+  "end_date": "2027-01-03",
+  "summary": "About 100 works tracing painting and artistic life in Nanjing across the fall of the Ming dynasty.",
+  "url": "https://www.metmuseum.org/exhibitions/city-of-memory-nanjing-in-the-17th-century",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--flip-sides-seeing-korean-art-anew",
+  "venue_id": "met",
+  "title": "Flip Sides: Seeing Korean Art Anew",
+  "start_date": null,
+  "end_date": "2027-05-31",
+  "summary": "About 50 Korean objects, many displayed from unusual angles to show how they were made and used.",
+  "url": "https://www.metmuseum.org/exhibitions/flip-sides-seeing-korean-art-anew",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--household-gods-hindu-devotional-prints-1860-1930",
+  "venue_id": "met",
+  "title": "Household Gods: Hindu Devotional Prints, 1860–1930",
+  "start_date": null,
+  "end_date": "2027-06-27",
+  "summary": "About 120 chromolithograph devotional prints from Calcutta, Poona and Bombay, with paintings and portable shrines.",
+  "url": "https://www.metmuseum.org/exhibitions/household-gods-hindu-devotional-prints-1860-1930",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--the-infinite-artistry-of-japanese-ceramics",
+  "venue_id": "met",
+  "title": "The Infinite Artistry of Japanese Ceramics",
+  "start_date": null,
+  "end_date": "2027-08-08",
+  "summary": "About 350 works from the Packard Collection, from early Japanese wares to contemporary ceramic sculpture.",
+  "url": "https://www.metmuseum.org/exhibitions/the-infinite-artistry-of-japanese-ceramics",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--ecologies-of-painting",
+  "venue_id": "met",
+  "title": "Ecologies of Painting",
+  "start_date": null,
+  "end_date": "2027-01-17",
+  "summary": "A one-gallery installation of European paintings from about 1525–1775 on the entanglement of human and natural histories.",
+  "url": "https://www.metmuseum.org/exhibitions/ecologies-of-painting",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--afterlives-contemporary-art-in-the-byzantine-crypt",
+  "venue_id": "met",
+  "title": "Afterlives: Contemporary Art in the Byzantine Crypt",
+  "start_date": null,
+  "end_date": "2027-01-10",
+  "summary": "Contemporary works on mortality shown alongside ancient burial objects in the Byzantine Crypt.",
+  "url": "https://www.metmuseum.org/exhibitions/afterlives-contemporary-art-in-the-byzantine-crypt",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--across-wine-dark-seas-art-and-identity-beyond-ancient-greece",
+  "venue_id": "met",
+  "title": "Across Wine-Dark Seas: Art and Identity beyond Ancient Greece",
+  "start_date": "2026-12-20",
+  "end_date": "2027-04-11",
+  "summary": "Ancient art from beyond the Greek mainland.",
+  "url": "https://www.metmuseum.org/exhibitions/across-wine-dark-seas-art-and-identity-beyond-ancient-greece",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--graphic-modernity-selections-from-the-department-of-drawings-and-prints",
+  "venue_id": "met",
+  "title": "Graphic Modernity: Selections from the Department of Drawings and Prints",
+  "start_date": "2027-01-07",
+  "end_date": "2027-05-11",
+  "summary": "Modern works on paper from the Met’s Department of Drawings and Prints.",
+  "url": "https://www.metmuseum.org/exhibitions/graphic-modernity-selections-from-the-department-of-drawings-and-prints",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--the-american-guitar-a-twentieth-century-icon",
+  "venue_id": "met",
+  "title": "The American Guitar: A Twentieth-Century Icon",
+  "start_date": "2027-03-21",
+  "end_date": null,
+  "summary": "The American guitar in the 20th century.",
+  "url": "https://www.metmuseum.org/exhibitions/the-american-guitar-a-twentieth-century-icon",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--radiant-world-jahangir-and-mughal-india",
+  "venue_id": "met",
+  "title": "Radiant World: Jahangir and Mughal India",
+  "start_date": "2027-04-25",
+  "end_date": "2027-08-15",
+  "summary": "About 230 paintings, drawings, jeweled objects and textiles from the court of the Mughal emperor Jahangir.",
+  "url": "https://www.metmuseum.org/exhibitions/radiant-world-jahangir-and-mughal-india",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--extraordinary-fashion-and-the-poetics-of-the-everyday",
+  "venue_id": "met",
+  "title": "extraORDINARY: Fashion and the Poetics of the Everyday",
+  "start_date": "2027-05-09",
+  "end_date": "2028-01-09",
+  "summary": "The Costume Institute’s spring 2027 show on designers transforming everyday clothing and materials.",
+  "url": "https://www.metmuseum.org/exhibitions/extraordinary-fashion-and-the-poetics-of-the-everyday",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "met--felix-gonzalez-torres-the-spaces-between",
+  "venue_id": "met",
+  "title": "Felix Gonzalez-Torres: The Spaces Between",
+  "start_date": "2027-06-10",
+  "end_date": "2027-10-18",
+  "summary": "An exhibition of work by Felix Gonzalez-Torres.",
+  "url": "https://www.metmuseum.org/exhibitions/felix-gonzalez-torres-the-spaces-between",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--philip-guston-in-the-studio",
+  "venue_id": "moma",
+  "title": "Philip Guston: In the Studio",
+  "start_date": "2026-11-21",
+  "end_date": "2027-02-07",
+  "summary": "Paintings from Guston’s last decade, crowded with everyday objects, body fragments, eyes and hands.",
+  "url": "https://press.moma.org/exhibition/philipguston-inthestudio/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--yoko-ono-imagine-peace",
+  "venue_id": "moma",
+  "title": "Yoko Ono: IMAGINE PEACE",
+  "start_date": "2026-09-03",
+  "end_date": null,
+  "summary": "Works by Yoko Ono inviting visitors to think about peace; on view through spring 2027.",
+  "url": "https://press.moma.org/exhibition/yokoono/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--jakob-kudsk-steensen-wetland",
+  "venue_id": "moma",
+  "title": "Jakob Kudsk Steensen: Wetland",
+  "start_date": "2026-10-12",
+  "end_date": "2027-03-07",
+  "summary": "An immersive digital installation by Jakob Kudsk Steensen centered on wetland ecology.",
+  "url": "https://press.moma.org/exhibition/jakob-kudsk-steensen/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--nilima-sheikh-fractured-skies",
+  "venue_id": "moma",
+  "title": "Nilima Sheikh: Fractured Skies",
+  "start_date": "2026-09-27",
+  "end_date": "2027-06-13",
+  "summary": "Paintings by the Indian artist Nilima Sheikh.",
+  "url": "https://press.moma.org/exhibition/nilima-sheikh-fractured-skies/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--full-disclosure-the-edge-of-information-design",
+  "venue_id": "moma",
+  "title": "Full Disclosure: The Edge of Information Design",
+  "start_date": "2026-09-27",
+  "end_date": "2027-06-13",
+  "summary": "Design from the collection on how information is visualized.",
+  "url": "https://press.moma.org/exhibition/fulldisclosure/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--architects-of-liberation-modernism-in-western-africa",
+  "venue_id": "moma",
+  "title": "Architects of Liberation: Modernism in Western Africa",
+  "start_date": "2026-07-05",
+  "end_date": "2027-01-02",
+  "summary": "Modern architecture in seven West African countries from the late 1950s to the early 1980s.",
+  "url": "https://press.moma.org/exhibition/architects-of-liberation-modernism-in-western-africa/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--taking-back-our-space-photographic-perspectives",
+  "venue_id": "moma",
+  "title": "Taking Back Our Space: Photographic Perspectives",
+  "start_date": "2026-09-20",
+  "end_date": "2027-05-02",
+  "summary": "Photographs from MoMA’s collection.",
+  "url": "https://press.moma.org/exhibition/taking-back-our-space-photographic-perspectives/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--its-alive-a-century-of-animation-from-the-collection",
+  "venue_id": "moma",
+  "title": "It’s Alive! A Century of Animation from the Collection",
+  "start_date": "2026-08-01",
+  "end_date": null,
+  "summary": "A century of animation from MoMA’s film collection; on view through summer 2027.",
+  "url": "https://press.moma.org/film-media/itsalive/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--odili-donald-odita-songs-from-life",
+  "venue_id": "moma",
+  "title": "Odili Donald Odita: Songs from Life",
+  "start_date": "2025-04-08",
+  "end_date": null,
+  "summary": "A long-term installation by painter Odili Donald Odita; on view through spring 2027.",
+  "url": "https://press.moma.org/exhibition/odili-donald-odita/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--bold-is-better-80s-and-90s-design",
+  "venue_id": "moma",
+  "title": "Bold Is Better: ’80s and ’90s Design",
+  "start_date": "2027-01-17",
+  "end_date": "2027-05-22",
+  "summary": "Nearly 150 works of 1980s and ’90s furniture, graphics, fashion and other design from the collection.",
+  "url": "https://press.moma.org/exhibition/bold-is-better-80s-and-90s-design/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--mondrian-boogie-woogie",
+  "venue_id": "moma",
+  "title": "Mondrian Boogie Woogie",
+  "start_date": "2027-03-21",
+  "end_date": "2027-07-31",
+  "summary": "About 30 works from Mondrian’s last four years in New York, shown with the boogie woogie music that shaped them.",
+  "url": "https://press.moma.org/exhibition/mondrian/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--holly-herndon-and-mat-dryhurst-candlelight",
+  "venue_id": "moma",
+  "title": "Holly Herndon and Mat Dryhurst: Candlelight",
+  "start_date": "2027-03-27",
+  "end_date": "2027-06-13",
+  "summary": "A media work by Holly Herndon and Mat Dryhurst.",
+  "url": "https://press.moma.org/film-media/herndon-dryhurst/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--freedom-and-futures-emancipatory-art-in-africa-1956-1982",
+  "venue_id": "moma",
+  "title": "Freedom and Futures: Emancipatory Art in Africa, 1956–1982",
+  "start_date": "2027-05-02",
+  "end_date": "2027-08-14",
+  "summary": "African modern art of the independence era and artists’ roles in nation-building.",
+  "url": "https://press.moma.org/exhibition/freedom-and-futures/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "moma--eva-hesse-wild-space-1957-1970",
+  "venue_id": "moma",
+  "title": "Eva Hesse: Wild Space, 1957–1970",
+  "start_date": "2027-05-30",
+  "end_date": "2027-09-25",
+  "summary": "Eva Hesse’s drawings alongside key paintings and sculptures, her first major New York museum show in two decades.",
+  "url": "https://press.moma.org/exhibition/evahesse/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "guggenheim--i-dream-in-another-language-do-ho-suh",
+  "venue_id": "guggenheim",
+  "title": "I dream in another language: Do Ho Suh",
+  "start_date": null,
+  "end_date": null,
+  "summary": "More than 50 drawings, sculptures and installations by Do Ho Suh, including a full-scale fabric replica of his former Chelsea apartments.",
+  "url": "https://www.guggenheim.org/exhibitions",
+  "source": "web",
+  "checked": "2026-11-29",
+  "tba": "Feb 2027"
+ },
+ {
+  "id": "frick--painting-with-fire-susanne-de-court-and-the-art-of-enamel",
+  "venue_id": "frick",
+  "title": "Painting with Fire: Susanne de Court and the Art of Enamel",
+  "start_date": "2027-04-08",
+  "end_date": "2027-07-12",
+  "summary": "Painted enamels by the Renaissance Limoges enameler Susanne de Court.",
+  "url": "https://www.frick.org/exhibitions/de_court",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "frick--imagined-lives-alison-watt-at-the-frick",
+  "venue_id": "frick",
+  "title": "Imagined Lives: Alison Watt at the Frick",
+  "start_date": "2027-04-28",
+  "end_date": "2027-08-02",
+  "summary": "New paintings by the Scottish artist Alison Watt made in response to the Frick.",
+  "url": "https://www.frick.org/exhibitions/watt",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "morgan--graphic-devotions-late-medieval-european-blockbooks",
+  "venue_id": "morgan",
+  "title": "Graphic Devotions: Late Medieval European Blockbooks",
+  "start_date": "2026-11-06",
+  "end_date": "2027-05-16",
+  "summary": "Mid-15th-century books printed entirely from woodcuts, centered on the Morgan’s complete Ars moriendi.",
+  "url": "https://www.themorgan.org/exhibitions/blockbooks",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "morgan--ragtime-cakewalk-in-pianoland",
+  "venue_id": "morgan",
+  "title": "Ragtime: Cakewalk in Pianoland",
+  "start_date": "2026-11-13",
+  "end_date": "2027-06-13",
+  "summary": "Sheet music and related material tracing ragtime from Scott Joplin and Ernest Hogan to Broadway, film and early jazz.",
+  "url": "https://www.themorgan.org/exhibitions/ragtime",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "morgan--william-blake-paradise-lost",
+  "venue_id": "morgan",
+  "title": "William Blake: Paradise Lost",
+  "start_date": "2027-02-26",
+  "end_date": "2027-05-23",
+  "summary": "Blake’s Milton watercolors, illuminated books and paintings for the bicentenary of his death, with works by Fuseli and Flaxman.",
+  "url": "https://www.themorgan.org/exhibitions/william-blake",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "brooklyn-museum--cezanne-to-modigliani-gifts-of-modern-art-from-the-pearlman-collection",
+  "venue_id": "brooklyn-museum",
+  "title": "Cézanne to Modigliani: Gifts of Modern Art from the Pearlman Collection",
+  "start_date": "2026-10-02",
+  "end_date": "2027-04-18",
+  "summary": "More than 50 modern European paintings, sculptures and works on paper by Cézanne, Modigliani, Degas, Gauguin, Soutine and others.",
+  "url": "https://brooklynmuseum.org/exhibitions/pearlman-collection",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "zwirner--jem-perucchini-sospiro",
+  "venue_id": "zwirner",
+  "title": "Jem Perucchini: Sospiro",
+  "start_date": "2026-11-06",
+  "end_date": "2026-12-19",
+  "summary": "Paintings by Jem Perucchini at Zwirner’s Tribeca gallery, 52 Walker Street.",
+  "url": "https://www.davidzwirner.com/galleries/new-york/tribeca",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "sculpturecenter--aziz-hazara-coming-home",
+  "venue_id": "sculpturecenter",
+  "title": "Aziz Hazara: Coming Home",
+  "start_date": "2026-09-19",
+  "end_date": "2026-12-28",
+  "summary": "An installation built from debris gathered at a single site.",
+  "url": "https://www.sculpture-center.org/exhibitions/14935/aziz-hazara-coming-home",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "sculpturecenter--cevdet-erek-americas",
+  "venue_id": "sculpturecenter",
+  "title": "Cevdet Erek: Americas",
+  "start_date": "2026-09-19",
+  "end_date": "2026-12-28",
+  "summary": "A site-specific sound commission.",
+  "url": "https://www.sculpture-center.org/exhibitions/14942/cevdet-erek-americas",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "sculpturecenter--yining-fei-feral-sediment",
+  "venue_id": "sculpturecenter",
+  "title": "Yining Fei: Feral Sediment",
+  "start_date": "2026-09-19",
+  "end_date": "2026-12-28",
+  "summary": "Newly commissioned work by Yining Fei.",
+  "url": "https://www.sculpture-center.org/exhibitions/14938/yining-fei-feral-sediment",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "sculpturecenter--in-practice-jianxin-tian",
+  "venue_id": "sculpturecenter",
+  "title": "In Practice: Jianxin Tian",
+  "start_date": "2027-01-27",
+  "end_date": "2027-03-08",
+  "summary": "A commission in SculptureCenter’s In Practice series for emerging artists.",
+  "url": "https://www.sculpture-center.org/",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "sculpturecenter--berenice-olmedo",
+  "venue_id": "sculpturecenter",
+  "title": "Berenice Olmedo",
+  "start_date": null,
+  "end_date": null,
+  "summary": "A ground-floor solo exhibition extending Olmedo’s work on prosthetics and machinic bodies.",
+  "url": "https://www.sculpture-center.org/",
+  "source": "web",
+  "checked": "2026-11-29",
+  "tba": "Jan 2027"
+ },
+ {
+  "id": "pioneer-works--finnegan-shannon-there-is-no-me-without-you",
+  "venue_id": "pioneer-works",
+  "title": "Finnegan Shannon: There is no me without you",
+  "start_date": "2026-09-12",
+  "end_date": "2026-12-20",
+  "summary": "An interactive installation in which a conveyor belt brings artworks to seated visitors, hosting rotating presentations by other artists.",
+  "url": "https://pioneerworks.org/exhibitions/finnegan-shannon-there-is-no-me-without-you",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "pioneer-works--lajune-mcmillian-child-ren-of-the-bloom",
+  "venue_id": "pioneer-works",
+  "title": "LaJuné McMillian: Child/ren of the Bloom",
+  "start_date": "2026-09-12",
+  "end_date": "2026-12-20",
+  "summary": "An immersive, gesture-responsive video installation of plankton and algal blooms, with a look back at Ernst Haeckel’s marine drawings.",
+  "url": "https://pioneerworks.org/exhibitions/lajune-mcmillian-child-ren-of-the-bloom",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "pioneer-works--selva-aparicio-de-tot-cor-with-all-my-heart",
+  "venue_id": "pioneer-works",
+  "title": "Selva Aparicio: De tot Cor (With All My Heart)",
+  "start_date": "2027-01-17",
+  "end_date": "2027-04-11",
+  "summary": "Sculptures about grief and care made from cemetery refuse and natural materials.",
+  "url": "https://pioneerworks.org/exhibitions/selva-aparicio-de-tot-cor-with-all-my-heart",
+  "source": "web",
+  "checked": "2026-11-29"
+ },
+ {
+  "id": "pioneer-works--jemila-macewan-dead-gods",
+  "venue_id": "pioneer-works",
+  "title": "Jemila MacEwan: Dead Gods",
+  "start_date": null,
+  "end_date": null,
+  "summary": "Towering sculptures grown from fungal mycelium, recalling the extinct organism Prototaxites.",
+  "url": "https://pioneerworks.org/on-view/jemila-macewan-dead-gods",
+  "source": "web",
+  "checked": "2026-11-29",
+  "tba": "On view through Feb 2027"
  },
  {
   "id": "christies--classic-week-2027",
