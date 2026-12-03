@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>On View New York</title>
+<meta name="description" content="The exhibitions worth seeing in Manhattan, Brooklyn and Long Island City, sorted by genre. Updated every Sunday.">
+<meta property="og:title" content="On View New York">
+<meta property="og:description" content="The exhibitions worth seeing in Manhattan, Brooklyn and Long Island City, sorted by genre. Updated every Sunday.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f0c10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f0c10'/%3E%3Crect x='14' y='12' width='36' height='40' fill='none' stroke='%23d4ad62' stroke-width='4'/%3E%3Crect x='22' y='20' width='20' height='24' fill='%23d4ad62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout idea: a dark gallery after hours. Phone first: one column, thumb-reachable actions,
+     genre tiles as the front door; on wide screens the same blocks spread into a grid. */
+  --bg:#0f0c10;
+  --surface:#19151b;
+  --surface-2:#231d26;
+  --ink:#f1ebe1;
+  --muted:#b3a99f;
+  --line:#352d39;
+  --gilt:#d4ad62;
+  --gilt-ink:#1a1308;
+  --closing:#ee8a66;
+  --opening:#8fcab4;
+  --upcoming:#a7b7e2;
+  --font-display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
+  --font-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --pad:18px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font-family:var(--font-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+button{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--gilt);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Header */
+.top{position:sticky;top:0;z-index:20;background:rgba(15,12,16,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:56px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand svg{width:26px;height:26px;flex:none}
+.brand b{font-family:var(--font-display);font-weight:600;font-size:25px;letter-spacing:.01em;line-height:1}
+.brand small{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gilt);font-weight:600;margin-top:2px}
+.icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1px solid transparent;background:none;cursor:pointer;text-decoration:none}
+.icon-btn:hover{border-color:var(--line)}
+.icon-btn svg{width:22px;height:22px}
+.badge{position:absolute;top:6px;right:5px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--gilt);color:var(--gilt-ink);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+/* Type */
+h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;text-wrap:balance;line-height:1.08}
+h1{font-size:clamp(36px,9vw,60px)}
+h2{font-size:28px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gilt);font-weight:600}
+.muted{color:var(--muted)}
+.section{padding:28px 0 8px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+.section-head a{font-size:14px;color:var(--gilt);text-decoration:none;font-weight:600;white-space:nowrap}
+
+/* Intro */
+.intro{padding:26px 0 4px}
+.intro p{margin:10px 0 0;color:var(--muted);max-width:52ch}
+
+/* Featured carousel */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 6px;margin:0 calc(var(--pad) * -1);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.feature{scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.feature .art{aspect-ratio:4/5}
+.feature .body{padding:14px 14px 16px;display:grid;gap:4px}
+.feature h3{font-size:24px}
+
+/* Art (image or designed fallback) */
+.art{position:relative;background:var(--surface-2);overflow:hidden}
+.art img{width:100%;height:100%;object-fit:cover}
+.art .fallback{position:absolute;inset:0;display:flex;align-items:flex-end;padding:16px;background:radial-gradient(120% 90% at 20% 10%,rgba(255,255,255,.10),transparent 55%),linear-gradient(160deg,var(--tone,#3d2a4a),#0f0c10 92%)}
+.art .fallback span{font-family:var(--font-display);font-style:italic;font-size:64px;line-height:.8;color:rgba(241,235,225,.85)}
+.art .fallback i{position:absolute;inset:12px;border:1px solid rgba(212,173,98,.35)}
+.art .credit{position:absolute;right:8px;bottom:8px;font-size:10px;background:rgba(0,0,0,.55);color:#e8e0d4;padding:2px 6px;border-radius:4px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--c,var(--gilt))}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,var(--gilt))}
+.meta{font-size:14px;color:var(--muted)}
+
+/* Genre tiles */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tile{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1.1;text-decoration:none;border:1px solid var(--line);display:block}
+.tile .art{position:absolute;inset:0}
+.tile .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,12,16,0) 35%,rgba(15,12,16,.92))}
+.tile .label{position:absolute;left:12px;right:12px;bottom:12px}
+.tile .label b{display:block;font-family:var(--font-display);font-size:23px;font-weight:600;line-height:1.05}
+.tile .label span{font-size:13px;color:var(--muted)}
+.tile:hover{border-color:var(--gilt)}
+.tile .fallback span{display:none}
+.tile.wide{grid-column:span 2;aspect-ratio:2.4/1}
+
+/* Compact rows */
+.rows{display:grid;gap:2px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:10px 12px;background:var(--surface);text-decoration:none}
+.row .art{width:64px;height:64px;border-radius:8px}
+.row .art .fallback span{font-size:30px}.row .art .fallback{padding:8px}.row .art .fallback i{inset:5px}
+.row b{display:block;font-weight:600;font-size:15px;line-height:1.25}
+.row .when{font-size:13px;font-weight:600;color:var(--c,var(--muted));text-align:right;white-space:nowrap}
+
+/* Cards (genre pages) */
+.cards{display:grid;gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card .art{aspect-ratio:16/10;cursor:pointer}
+.card .body{padding:14px 16px 6px;display:grid;gap:6px}
+.card h3{font-size:25px;cursor:pointer}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted)}
+.tag.g{color:var(--gilt);border-color:rgba(212,173,98,.45)}
+.dialogue{font-size:14px;border-left:2px solid var(--gilt);padding:4px 10px;color:#ddd4c7}
+.dialogue b{color:var(--gilt);font-weight:600}
+.actions{display:flex;gap:8px;padding:10px 12px 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);font-weight:600;font-size:14px;cursor:pointer;text-decoration:none;flex:1}
+.btn svg{width:18px;height:18px}
+.btn.primary{background:var(--gilt);border-color:var(--gilt);color:var(--gilt-ink)}
+.btn.saved{border-color:var(--gilt);color:var(--gilt)}
+.btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
+
+/* Filter bar on genre pages */
+.page-head{padding:18px 0 10px;display:grid;gap:6px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--gilt);text-decoration:none;font-weight:600}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px var(--pad) 10px;margin:0 calc(var(--pad) * -1);scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:14px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--gilt);border-color:var(--gilt);color:var(--gilt-ink);font-weight:600}
+.chip small{opacity:.7;margin-left:4px}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select{font:inherit;font-size:14px;min-height:36px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:0 10px}
+.count{font-size:14px;color:var(--muted);margin-left:auto}
+.subhead{font-family:var(--font-display);font-size:22px;margin:24px 0 10px;color:var(--muted)}
+
+/* Show detail */
+.detail .art{aspect-ratio:4/3;border-radius:0 0 18px 18px;margin:0 calc(var(--pad) * -1)}
+.detail .body{display:grid;gap:10px;padding:18px 0}
+.detail h1{font-size:clamp(32px,8vw,48px)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;border-top:1px solid var(--line);padding-top:12px;margin:4px 0 0}
+.facts dt{color:var(--muted)}.facts dd{margin:0}
+.detail .actions{padding:6px 0;flex-wrap:wrap}
+.detail .actions .btn{flex:1 1 40%}
+
+/* Subscribe */
+.subscribe{background:linear-gradient(160deg,#2a1d24,#151117);border:1px solid var(--line);border-radius:18px;padding:22px 18px;display:grid;gap:10px}
+.subscribe form{display:flex;gap:8px;flex-wrap:wrap}
+.subscribe input{flex:1 1 200px;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;padding:0 14px}
+.subscribe .btn{flex:0 0 auto}
+
+/* Empty, toast, footer */
+.empty{border:1px dashed var(--line);border-radius:14px;padding:26px;text-align:center;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:600;font-size:14px;z-index:50;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.search{display:flex;gap:8px;margin:14px 0}
+.search input{flex:1;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;padding:0 14px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:26px 0 50px;color:var(--muted);font-size:14px}
+footer .cols{display:grid;gap:18px}
+footer h3{font-size:20px;color:var(--ink);margin-bottom:4px}
+.perm{display:grid;gap:10px}
+.perm div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.perm b{font-family:var(--font-display);font-size:20px;display:block}
+
+/* Wider screens */
+@media (min-width:700px){
+  .rail{grid-auto-columns:calc((100% - 28px)/3);margin:0;padding:0 0 6px}
+  .tiles{grid-template-columns:repeat(4,1fr)}
+  .tile.wide{grid-column:span 2}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .rows-pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  footer .cols{grid-template-columns:repeat(3,1fr)}
+  .perm{grid-template-columns:repeat(2,1fr)}
+  .detail{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start;padding-top:20px}
+  .detail .art{margin:0;border-radius:18px}
+}
+@media (min-width:1000px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="On View New York, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="6" width="44" height="52" fill="none" stroke="#d4ad62" stroke-width="4"/><rect x="20" y="16" width="24" height="32" fill="#d4ad62"/></svg>
+      <span><b>On View</b><small>New York</small></span>
+    </a>
+    <a class="icon-btn" href="#search" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+    <a class="icon-btn" href="#saved" aria-label="My list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="badge" id="saved-count" hidden></span></a>
+  </div>
+</header>
+
+<main class="wrap" id="app"></main>
+
+<footer>
+  <div class="wrap cols">
+    <div><h3>On View New York</h3><p>Exhibitions across Manhattan, Brooklyn and Long Island City, chosen and labeled by genre. Updated every Sunday evening.</p></div>
+    <div><h3>How shows are labeled</h3><p>Each show gets its period or movement, its medium and, where it matters, its culture or region. Living artists responding to an earlier tradition are listed as “in dialogue with” it.</p></div>
+    <div><h3>Before you go</h3><p>Hours and admission change. Check the venue’s own page before you visit. Images courtesy of the venues.</p></div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const AS_OF = "__AS_OF__";
+const FAMILIES = __FAMILIES__;
+const SHOWS = __SHOWS__;
+const PERMANENT = __PERMANENT__;
+const META = __META__;
+const NEWSLETTER = __NEWSLETTER__;
+
+/* ---------- basics ---------- */
+const $ = s => document.querySelector(s);
+const D = s => new Date(s + "T12:00:00");
+const today = D(AS_OF), DAY = 864e5;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const fmt = s => D(s).toLocaleDateString("en-US", {month:"short", day:"numeric"});
+const fmtY = s => D(s).toLocaleDateString("en-US", {month:"short", day:"numeric", year:"numeric"});
+const slug = s => s.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const BY_ID = Object.fromEntries(SHOWS.map(s => [s.id, s]));
+const FAMILY_ORDER = Object.keys(FAMILIES);
+const TONES = {"Old Masters":"#6e2430","18th–19th century":"#1f4a4a","Modern":"#2c2f5e","Contemporary":"#47304f","Photography":"#34343b","Design & fashion":"#5a3d22","Ancient & world":"#3e4a26"};
+const PLACEHOLDER = /^(see venue|check with venue|—|-)?$/i;
+
+function familyOf(s){
+  for (const f of FAMILY_ORDER) if (f !== "Ancient & world" && s.genres.some(g => FAMILIES[f].includes(g))) return f;
+  return s.genres.some(g => FAMILIES["Ancient & world"].includes(g)) ? "Ancient & world" : "Contemporary";
+}
+function inFamily(s, f){ return s.genres.some(g => FAMILIES[f].includes(g)); }
+function relatedTo(s, f){ return (s.related||[]).some(r => FAMILIES[f].includes(r.g)); }
+
+function status(s){
+  if (s.tba) return {k:"tba", label:"Dates TBA", c:"var(--upcoming)"};
+  const st = s.start ? D(s.start) : null, en = s.end ? D(s.end) : null;
+  if (st && st > today){ const d = Math.round((st - today)/DAY); return {k: d <= 14 ? "opening" : "upcoming", label: d <= 1 ? "Opens tomorrow" : `Opens ${fmt(s.start)}`, c: d <= 14 ? "var(--opening)" : "var(--upcoming)"}; }
+  if (!en) return {k:"onview", label:"On view", c:"var(--gilt)"};
+  const left = Math.round((en - today)/DAY);
+  if (left <= 21) return {k:"closing", label: left <= 0 ? "Last day" : left === 1 ? "Closes tomorrow" : `Closes in ${left} days`, c:"var(--closing)"};
+  return {k:"onview", label:"On view", c:"var(--gilt)"};
+}
+function dates(s){
+  if (s.tba) return `Expected ${s.tba}`;
+  if (s.start && s.end) return `${fmtY(s.start)} – ${fmtY(s.end)}`;
+  if (s.end) return `Through ${fmtY(s.end)}`;
+  if (s.start) return `${D(s.start) > today ? "Opens" : "Since"} ${fmtY(s.start)}${s.ongoing ? " · ongoing" : ""}`;
+  return "Dates on the venue’s site";
+}
+function art(s, cls=""){
+  const tone = TONES[familyOf(s)] || "#3d2a4a";
+  const fb = `<div class="fallback" style="--tone:${tone}"><i></i><span>${esc((s.title.match(/[A-Za-z0-9]/)||["·"])[0])}</span></div>`;
+  const img = s.image ? `<img src="${esc(s.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><span class="credit">${esc(s.image_credit||"Courtesy the venue")}</span>` : "";
+  return `<div class="art ${cls}">${fb}${img}</div>`;
+}
+
+/* ---------- saved list ---------- */
+let saved = [];
+try { saved = JSON.parse(localStorage.getItem("onview-saved") || "[]").filter(id => BY_ID[id]); } catch(e) {}
+function persist(){ try { localStorage.setItem("onview-saved", JSON.stringify(saved)); } catch(e) {} badge(); }
+function badge(){ const b = $("#saved-count"); b.hidden = !saved.length; b.textContent = saved.length; }
+function toggleSave(id){
+  const i = saved.indexOf(id);
+  if (i >= 0) saved.splice(i,1); else saved.push(id);
+  persist(); toast(i >= 0 ? "Removed from your list" : "Saved to your list");
+  document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach(b => paintSave(b, id));
+}
+function paintSave(b, id){ const on = saved.includes(id); b.classList.toggle("saved", on); b.setAttribute("aria-pressed", on); b.querySelector("span").textContent = on ? "Saved" : "Save"; }
+
+/* ---------- sharing ---------- */
+const base = () => location.origin + location.pathname;
+async function share(title, text, url){
+  if (navigator.share){ try { await navigator.share({title, text, url}); return; } catch(e){ if (e.name === "AbortError") return; } }
+  try { await navigator.clipboard.writeText(url); toast("Link copied"); } catch(e){ prompt("Copy this link", url); }
+}
+function shareShow(id){ const s = BY_ID[id]; share(s.title, `${s.title} at ${s.venue}`, `${base()}#show-${encodeURIComponent(id)}`); }
+function shareList(ids, name){ share(name || "My art list", `${ids.length} shows on On View New York`, `${base()}?list=${ids.map(encodeURIComponent).join(",")}${name ? "&name=" + encodeURIComponent(name) : ""}#list`); }
+let toastTimer;
+function toast(msg){ const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("on"), 1800); }
+
+/* ---------- calendar ---------- */
+function calLink(s){
+  let day = (s.start && D(s.start) > today) ? D(s.start) : new Date(today);
+  while (day.getDay() !== 6) day = new Date(day.getTime() + DAY);
+  if (s.end && day > D(s.end)) day = (s.start && D(s.start) > today) ? D(s.start) : new Date(today);
+  const ymd = `${day.getFullYear()}${String(day.getMonth()+1).padStart(2,"0")}${String(day.getDate()).padStart(2,"0")}`;
+  const details = [s.title, s.venue, s.end ? `On view through ${fmtY(s.end)}` : "", PLACEHOLDER.test(s.hours||"") ? "" : `Hours: ${s.hours}`, `Admission: ${s.admission}`, `Subway: ${s.subway}`, `${base()}#show-${s.id}`].filter(Boolean).join("\n");
+  return "https://calendar.google.com/calendar/render?" + new URLSearchParams({action:"TEMPLATE", text:`Art: ${s.title}`, dates:`${ymd}T110000/${ymd}T130000`, ctz:"America/New_York", details, location:`${s.venue}, ${s.address}`});
+}
+
+/* ---------- building blocks ---------- */
+const ICON = {
+  save:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
+  share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v13M7 8l5-5 5 5M5 14v6h14v-6"/></svg>',
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  back:'<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>'
+};
+function actionBtns(s){
+  const inBtn = s.tba ? `<span class="btn primary" aria-disabled="true">${ICON.cal}I’m in</span>` : `<a class="btn primary" href="${esc(calLink(s))}" target="_blank" rel="noopener">${ICON.cal}I’m in</a>`;
+  return `${inBtn}<button class="btn" data-save="${esc(s.id)}" aria-pressed="false">${ICON.save}<span>Save</span></button><button class="btn" data-share="${esc(s.id)}" aria-label="Share ${esc(s.title)}">${ICON.share}<span>Share</span></button>`;
+}
+function card(s, note=""){
+  const st = status(s);
+  const rel = (s.related||[]).map(r => `<div class="dialogue">In dialogue with <b>${esc(r.g)}</b>: ${esc(r.note)}</div>`).join("");
+  return `<article class="card">
+    <a href="#show-${encodeURIComponent(s.id)}" tabindex="-1" aria-hidden="true">${art(s)}</a>
+    <div class="body">
+      <span class="pill" style="--c:${st.c}">${esc(st.label)}</span>
+      <h3><a href="#show-${encodeURIComponent(s.id)}" style="text-decoration:none">${esc(s.title)}</a></h3>
+      <div class="meta">${esc(s.venue)} · ${esc(s.hood)}</div>
+      <div class="meta">${esc(dates(s))}</div>
+      ${note ? `<div class="meta" style="color:var(--gilt)">${esc(note)}</div>` : ""}
+      <div class="tags">${s.genres.slice(0,3).map(g => `<span class="tag g">${esc(g)}</span>`).join("")}${s.free ? '<span class="tag">Free</span>' : ""}</div>
+      ${rel}
+    </div>
+    <div class="actions">${actionBtns(s)}</div>
+  </article>`;
+}
+function row(s, when, c){
+  return `<a class="row" href="#show-${encodeURIComponent(s.id)}">${art(s)}<span><b>${esc(s.title)}</b><span class="meta">${esc(s.venue)}</span></span><span class="when" style="--c:${c||"var(--muted)"}">${esc(when)}</span></a>`;
+}
+function subscribeBox(){
+  return `<section class="section"><div class="subscribe">
+    <span class="eyebrow">Every Sunday evening</span>
+    <h2>Get the week’s shows by email</h2>
+    <p class="muted" style="margin:0">What’s opening, what’s closing, and a few picks worth the trip. One email a week.</p>
+    <form id="sub-form" ${NEWSLETTER ? `action="${esc(NEWSLETTER)}" method="post" target="_blank"` : ""}>
+      <label class="sr" for="sub-email">Email address</label>
+      <input id="sub-email" name="email" type="email" required placeholder="you@example.com" autocomplete="email">
+      <button class="btn primary" type="submit">Subscribe</button>
+    </form>
+  </div></section>`;
+}
+function wire(){
+  document.querySelectorAll("[data-save]").forEach(b => { paintSave(b, b.dataset.save); b.onclick = () => toggleSave(b.dataset.save); });
+  document.querySelectorAll("[data-share]").forEach(b => b.onclick = () => shareShow(b.dataset.share));
+  const f = $("#sub-form");
+  if (f) f.onsubmit = e => { if (!NEWSLETTER){ e.preventDefault(); toast("Sign-ups open soon"); } else setTimeout(() => toast("Check your inbox to confirm"), 300); };
+}
+
+/* ---------- views ---------- */
+const live = SHOWS.filter(s => !s.end || D(s.end) >= today);
+function picks(){
+  const used = new Set(), out = [];
+  const scored = live.filter(s => !s.tba && (!s.start || D(s.start) <= new Date(today.getTime() + 6*DAY))).map(s => {
+    const st = status(s); let sc = 0;
+    if (st.k === "closing") sc += 3;
+    if (s.start && D(s.start) > new Date(today.getTime() - 14*DAY)) sc += 2;
+    if (s.image) sc += 2;
+    if (s.type === "Museum") sc += 1;
+    return [sc, s];
+  }).sort((a,b) => b[0] - a[0]);
+  for (const [, s] of scored){ if (used.has(s.venue) || out.length >= 6) continue; used.add(s.venue); out.push(s); }
+  return out;
+}
+function home(){
+  const closing = live.filter(s => status(s).k === "closing").sort((a,b) => D(a.end) - D(b.end)).slice(0,6);
+  const opening = live.filter(s => ["opening","upcoming","tba"].includes(status(s).k)).sort((a,b) => (a.start||"9") < (b.start||"9") ? -1 : 1).slice(0,6);
+  const fams = FAMILY_ORDER.map(f => [f, live.filter(s => inFamily(s,f))]).filter(([,l]) => l.length);
+  const tileImg = list => list.find(s => s.image) || list[0];
+  const free = live.filter(s => s.free);
+  return `
+  <section class="intro">
+    <span class="eyebrow">Week of ${esc(fmt(AS_OF))}</span>
+    <h1>What’s on view in New York</h1>
+    <p>${live.length} exhibitions across Manhattan, Brooklyn and Long Island City, sorted by genre. Pick a tradition, save what you like, and share a plan with a friend.</p>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>This week</h2></div>
+    <div class="rail">${picks().map(s => { const st = status(s); return `<a class="feature" href="#show-${encodeURIComponent(s.id)}" style="text-decoration:none">${art(s)}<div class="body"><span class="pill" style="--c:${st.c}">${esc(st.label)}</span><h3>${esc(s.title)}</h3><span class="meta">${esc(s.venue)} · ${esc(s.hood)}</span></div></a>`; }).join("")}</div>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>Browse by genre</h2><a href="#genre-all">All shows</a></div>
+    <div class="tiles">
+      ${fams.map(([f,l]) => { const s = tileImg(l); return `<a class="tile" href="#genre-${slug(f)}">${art({...s, title:f})}<div class="shade"></div><div class="label"><b>${esc(f)}</b><span>${l.length} show${l.length>1?"s":""}</span></div></a>`; }).join("")}
+      ${free.length ? `<a class="tile${fams.length % 2 ? "" : " wide"}" href="#genre-all-free">${art({...(tileImg(free)), title:"Free"})}<div class="shade"></div><div class="label"><b>Free to visit</b><span>${free.length} shows, no ticket needed</span></div></a>` : ""}
+    </div>
+  </section>
+  <div class="rows-pair">
+    <section class="section"><div class="section-head"><h2>Closing soon</h2></div>
+      ${closing.length ? `<div class="rows">${closing.map(s => row(s, status(s).label.replace("Closes in ","").replace(" days"," days left"), "var(--closing)")).join("")}</div>` : `<div class="empty">Nothing closes in the next three weeks.</div>`}</section>
+    <section class="section"><div class="section-head"><h2>Opening soon</h2></div>
+      ${opening.length ? `<div class="rows">${opening.map(s => row(s, s.tba ? "TBA" : fmt(s.start), "var(--opening)")).join("")}</div>` : `<div class="empty">No openings announced yet.</div>`}</section>
+  </div>
+  ${subscribeBox()}
+  <section class="section"><div class="section-head"><h2>Always on view</h2></div>
+    <div class="perm">${PERMANENT.map(p => `<div><b>${esc(p.t)}</b><span class="meta">${esc(p.v)}</span><p style="margin:6px 0 0">${esc(p.d)}</p></div>`).join("")}</div></section>`;
+}
+
+let gstate = {sub:new Set(), area:"", sort:"closing", free:false};
+function genrePage(key){
+  const freeOnly = key.endsWith("-free"); const fkey = key.replace(/-free$/,"");
+  const fam = FAMILY_ORDER.find(f => slug(f) === fkey);
+  if (gstate.key !== key) gstate = {key, sub:new Set(), area:"", sort:"closing", free:freeOnly};
+  const title = fam || (freeOnly ? "Free to visit" : "All exhibitions");
+  let direct = fam ? live.filter(s => inFamily(s, fam)) : live.slice();
+  let related = fam ? live.filter(s => !inFamily(s, fam) && relatedTo(s, fam)) : [];
+  const subs = fam ? FAMILIES[fam].map(g => [g, direct.filter(s => s.genres.includes(g)).length]).filter(([,n]) => n) : [];
+  const keep = s => (!gstate.sub.size || s.genres.some(g => gstate.sub.has(g)) || (s.related||[]).some(r => gstate.sub.has(r.g)))
+    && (!gstate.area || s.area === gstate.area) && (!gstate.free || s.free);
+  const order = {closing:(a,b) => (a.end||"9999") < (b.end||"9999") ? -1 : 1, newest:(a,b) => (b.start||"") < (a.start||"") ? -1 : 1, az:(a,b) => a.title.localeCompare(b.title)}[gstate.sort];
+  direct = direct.filter(keep).sort(order); related = related.filter(keep).sort(order);
+  const total = direct.length + related.length;
+  return `
+  <div class="page-head">
+    <a class="back" href="#">${ICON.back}Home</a>
+    <h1>${esc(title)}</h1>
+    ${fam ? `<p class="muted" style="margin:0">${esc(FAMILIES[fam].slice(0,5).join(" · "))}${FAMILIES[fam].length>5?" …":""}</p>` : ""}
+  </div>
+  ${subs.length > 1 ? `<div class="chips" role="group" aria-label="Narrow by genre">${subs.map(([g,n]) => `<button class="chip" data-sub="${esc(g)}" aria-pressed="${gstate.sub.has(g)}">${esc(g)}<small>${n}</small></button>`).join("")}</div>` : ""}
+  <div class="controls">
+    <label class="sr" for="g-area">Area</label>
+    <select id="g-area"><option value="">All areas</option>${["Manhattan","Brooklyn","Long Island City"].map(a => `<option ${gstate.area===a?"selected":""}>${a}</option>`).join("")}</select>
+    <label class="sr" for="g-sort">Sort</label>
+    <select id="g-sort"><option value="closing" ${gstate.sort==="closing"?"selected":""}>Closing soonest</option><option value="newest" ${gstate.sort==="newest"?"selected":""}>Newest</option><option value="az" ${gstate.sort==="az"?"selected":""}>A–Z</option></select>
+    <button class="chip" id="g-free" aria-pressed="${gstate.free}">Free</button>
+    <span class="count">${total} show${total===1?"":"s"}</span>
+  </div>
+  ${direct.length ? `<div class="cards">${direct.map(s => card(s)).join("")}</div>` : (related.length ? "" : `<div class="empty">No shows match. Try another area or clear the filters.</div>`)}
+  ${related.length ? `<h2 class="subhead">In dialogue with ${esc(title)}</h2><p class="muted" style="margin:-4px 0 12px">Contemporary work that responds to this tradition.</p><div class="cards">${related.map(s => card(s, (s.related.find(r => FAMILIES[fam].includes(r.g))||{}).note || "")).join("")}</div>` : ""}
+  `;
+}
+function wireGenre(){
+  document.querySelectorAll("[data-sub]").forEach(b => b.onclick = () => { const g = b.dataset.sub; gstate.sub.has(g) ? gstate.sub.delete(g) : gstate.sub.add(g); render(); });
+  const a = $("#g-area"); if (a) a.onchange = e => { gstate.area = e.target.value; render(); };
+  const so = $("#g-sort"); if (so) so.onchange = e => { gstate.sort = e.target.value; render(); };
+  const fr = $("#g-free"); if (fr) fr.onclick = () => { gstate.free = !gstate.free; render(); };
+}
+
+function showPage(id){
+  const s = BY_ID[id];
+  if (!s) return `<div class="page-head"><a class="back" href="#">${ICON.back}Home</a></div><div class="empty">This show has closed or moved. <a href="#">See what’s on now</a>.</div>`;
+  const st = status(s);
+  const fact = (k, v) => (v && !PLACEHOLDER.test(v)) ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : "";
+  const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${s.venue}, ${s.address}`);
+  const fam = familyOf(s);
+  return `
+  <div class="page-head"><a class="back" href="#genre-${slug(fam)}">${ICON.back}${esc(fam)}</a></div>
+  <article class="detail">
+    ${art(s)}
+    <div class="body">
+      <span class="pill" style="--c:${st.c}">${esc(st.label)}</span>
+      <h1>${esc(s.title)}</h1>
+      <div style="font-size:17px">${esc(s.venue)} <span class="muted">· ${esc(s.hood)}, ${esc(s.area)}</span></div>
+      <div class="meta">${esc(dates(s))}</div>
+      <p style="margin:6px 0 0">${esc(s.blurb)}</p>
+      ${(s.related||[]).map(r => `<div class="dialogue">In dialogue with <b>${esc(r.g)}</b>: ${esc(r.note)}</div>`).join("")}
+      <div class="tags">${s.genres.map(g => `<span class="tag g">${esc(g)}</span>`).join("")}${(s.media||[]).map(m => `<span class="tag">${esc(m)}</span>`).join("")}</div>
+      <div class="actions">${actionBtns(s)}</div>
+      <dl class="facts">
+        ${fact("Admission", s.admission)}${fact("Hours", s.hours)}${fact("Subway", s.subway)}${fact("Opening", s.reception)}
+        <dt>Address</dt><dd>${esc(s.address)}</dd>
+      </dl>
+      <div class="actions" style="padding-top:12px"><a class="btn" href="${esc(maps)}" target="_blank" rel="noopener">Directions</a><a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Venue page ↗</a></div>
+    </div>
+  </article>`;
+}
+
+function savedPage(){
+  const list = saved.map(id => BY_ID[id]).filter(Boolean);
+  return `
+  <div class="page-head"><a class="back" href="#">${ICON.back}Home</a><h1>My list</h1>
+    <p class="muted" style="margin:0">Shows you’ve saved on this phone or computer. Share the list to plan an outing together.</p></div>
+  ${list.length ? `<div class="controls"><button class="btn primary" id="share-list" style="flex:0 0 auto">${ICON.share}Share this list</button><button class="btn" id="clear-list" style="flex:0 0 auto">Clear</button><span class="count">${list.length} saved</span></div>
+    <div class="cards">${list.map(s => card(s)).join("")}</div>` : `<div class="empty">Nothing saved yet. Tap <b>Save</b> on any show to start a list.</div>`}`;
+}
+function sharedListPage(){
+  const p = new URLSearchParams(location.search);
+  const ids = (p.get("list")||"").split(",").map(decodeURIComponent).filter(id => BY_ID[id]);
+  const name = p.get("name") || "A list shared with you";
+  return `
+  <div class="page-head"><a class="back" href="#">${ICON.back}Home</a><span class="eyebrow">Shared list</span><h1>${esc(name)}</h1>
+    <p class="muted" style="margin:0">${ids.length} show${ids.length===1?"":"s"}. Tap <b>I’m in</b> on any of them to put it on your calendar.</p></div>
+  ${ids.length ? `<div class="controls"><button class="btn primary" id="save-all" style="flex:0 0 auto">${ICON.save}Add all to my list</button></div><div class="cards">${ids.map(id => card(BY_ID[id])).join("")}</div>` : `<div class="empty">These shows have closed. <a href="#">See what’s on now</a>.</div>`}`;
+}
+function searchPage(q=""){
+  const ql = q.trim().toLowerCase();
+  const res = ql ? live.filter(s => `${s.title} ${s.venue} ${s.hood} ${s.blurb} ${s.genres.join(" ")}`.toLowerCase().includes(ql)) : [];
+  return `
+  <div class="page-head"><a class="back" href="#">${ICON.back}Home</a><h1>Search</h1></div>
+  <form class="search" id="search-form" role="search"><label class="sr" for="q">Search shows</label><input id="q" type="search" value="${esc(q)}" placeholder="Artist, show, venue or neighborhood" autocomplete="off"></form>
+  <div id="results">${ql ? (res.length ? `<div class="cards">${res.map(s => card(s)).join("")}</div>` : `<div class="empty">No shows match “${esc(q)}”.</div>`) : ""}</div>`;
+}
+
+/* ---------- router ---------- */
+let lastQ = "";
+function render(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  const app = $("#app");
+  let html, after = () => {};
+  if (h.startsWith("show-")) html = showPage(h.slice(5));
+  else if (h.startsWith("genre-")) { html = genrePage(h.slice(6)); after = wireGenre; }
+  else if (h === "saved") { html = savedPage(); after = () => {
+      const sl = $("#share-list"); if (sl) sl.onclick = () => shareList(saved, "Our art list");
+      const cl = $("#clear-list"); if (cl) cl.onclick = () => { if (saved.length && confirmClear()) { saved = []; persist(); render(); } };
+    }; }
+  else if (h === "list" || new URLSearchParams(location.search).has("list") && h === "list") { html = sharedListPage(); after = () => {
+      const sa = $("#save-all"); if (sa) sa.onclick = () => { const ids = new URLSearchParams(location.search).get("list").split(",").map(decodeURIComponent).filter(id => BY_ID[id]); ids.forEach(id => { if (!saved.includes(id)) saved.push(id); }); persist(); toast(`Added ${ids.length} to your list`); render(); };
+    }; }
+  else if (h === "search") { html = searchPage(lastQ); after = () => { const q = $("#q"); q.focus(); q.oninput = e => { lastQ = e.target.value; $("#results").innerHTML = new DOMParser().parseFromString(searchPage(lastQ), "text/html").querySelector("#results").innerHTML; wire(); }; $("#search-form").onsubmit = e => e.preventDefault(); }; }
+  else html = home();
+  app.innerHTML = html; wire(); after();
+  if (!h.startsWith("genre-") || !render.keepScroll) window.scrollTo(0, 0);
+  render.keepScroll = false;
+}
+let clearArmed = false;
+function confirmClear(){ if (clearArmed) { clearArmed = false; return true; } clearArmed = true; toast("Tap Clear again to empty your list"); setTimeout(() => clearArmed = false, 2500); return false; }
+// Filters on a genre page re-render without jumping to the top.
+const _render = render;
+render = function(){ const y = window.scrollY, h = location.hash; _render(); if (h === render.lastHash && h.startsWith("#genre-")) window.scrollTo(0, y); render.lastHash = h; };
+window.addEventListener("hashchange", render);
+if (new URLSearchParams(location.search).has("list") && !location.hash) location.hash = "list";
+badge(); render();
+</script>
+</body>
+</html>
