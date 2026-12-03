@@ -55,6 +55,11 @@ aren't published. Check the page's script parses (`node --check` on the extracte
 - Commit `docs/index.html`, `data/labels.json`, `data/web_shows.json` and `data/published.json`, open a pull
   request and merge it. Do this before sending the email so its link shows this week's site.
 
+## After merging
+Merging triggers `.github/workflows/images.yml`, which looks up a press image for each new show
+(`data/images.json`) and rebuilds the website. Nothing to do by hand. The redesign preview lives at
+`docs/preview/` (built from `web/template_v2.html`) until it replaces the live page.
+
 ## 6. If something goes wrong
 Publish and send whatever is ready by 6 PM. Add a one-line note at the top of the email about anything
 skipped. Never send an empty email.

@@ -1,0 +1,54 @@
+name: Images and site rebuild
+
+# After each Sunday review (or any change to the listings), look up press images for new shows
+# and rebuild the website so they appear.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/labels.json"
+      - "data/web_shows.json"
+      - "web/**"
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: "Look again for shows that had no image"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: images
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install requests beautifulsoup4 lxml PyYAML
+
+      - name: Find press images
+        run: python -m scanner.images ${{ inputs.refresh && '--refresh' || '' }}
+
+      - name: Rebuild the website
+        run: python web/build.py
+
+      - name: Save
+        run: |
+          git config user.name "nyc-art-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/images.json docs
+          git diff --cached --quiet || git commit -m "Press images and site rebuild $(date -u +%Y-%m-%d)"
+          git pull --rebase -q origin main
+          git push

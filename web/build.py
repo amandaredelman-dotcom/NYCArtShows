@@ -52,6 +52,7 @@ def assemble(today: dt.date) -> tuple[list[dict], dict]:
     scan = load(DATA / "shows.json", {"shows": []})
     labels = load(DATA / "labels.json", {})
     web = load(DATA / "web_shows.json", [])
+    images = load(DATA / "images.json", {})
     out, queue = [], []
 
     def venue_bits(vid: str, fallback: dict) -> dict:
@@ -82,6 +83,10 @@ def assemble(today: dt.date) -> tuple[list[dict], dict]:
             "url": lab.get("url", s.get("url")),
             "source": s.get("source", "scan"),
         }
+        img = lab.get("image") or (images.get(sid) or {}).get("image")
+        if img:
+            show["image"] = img
+            show["image_credit"] = lab.get("image_credit") or (images.get(sid) or {}).get("credit") or f"Courtesy {show['venue']}"
         for k in ("hours", "admission"):
             if lab.get(k):
                 show[k] = lab[k]
@@ -132,6 +137,14 @@ def build_page(shows, meta, cfg, today):
     docs.mkdir(exist_ok=True)
     (docs / "index.html").write_text(page)
     (docs / ".nojekyll").touch()
+    # Redesign preview at /preview/ until it replaces the live page.
+    v2 = SITE / "template_v2.html"
+    if v2.exists():
+        prev = (v2.read_text().replace("__AS_OF__", today.isoformat()).replace("__FAMILIES__", js(FAMILIES))
+                  .replace("__SHOWS__", js(shows)).replace("__PERMANENT__", js(load(DATA / "permanent.json", [])))
+                  .replace("__META__", js(meta)).replace("__NEWSLETTER__", js(cfg.get("newsletter_form_url") or "")))
+        (docs / "preview").mkdir(exist_ok=True)
+        (docs / "preview" / "index.html").write_text(prev)
 
 
 def build_email(shows, meta, cfg, today, published):
