@@ -8,28 +8,34 @@
 <meta property="og:title" content="On View New York">
 <meta property="og:description" content="The exhibitions worth seeing in Manhattan, Brooklyn and Long Island City, sorted by genre. Updated every Sunday.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0f0c10">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f0c10'/%3E%3Crect x='14' y='12' width='36' height='40' fill='none' stroke='%23d4ad62' stroke-width='4'/%3E%3Crect x='22' y='20' width='20' height='24' fill='%23d4ad62'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0d0b0c">
+<meta property="og:image" content="https://amandaredelman-dotcom.github.io/NYCArtShows/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b0c'/%3E%3Ccircle cx='31' cy='32' r='22' fill='none' stroke='%23cfb07a' stroke-width='2'/%3E%3Ctext x='30' y='41' text-anchor='middle' font-family='Didot,Bodoni 72,Georgia,serif' font-style='italic' font-size='25' fill='%23f6f0e6'%3EOv%3C/text%3E%3Ccircle cx='47' cy='45' r='3.2' fill='%23c24a5a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400;1,6..96,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   /* Layout idea: a dark gallery after hours. Phone first: one column, thumb-reachable actions,
      genre tiles as the front door; on wide screens the same blocks spread into a grid. */
-  --bg:#0f0c10;
-  --surface:#19151b;
-  --surface-2:#231d26;
-  --ink:#f1ebe1;
-  --muted:#b3a99f;
-  --line:#352d39;
-  --gilt:#d4ad62;
-  --gilt-ink:#1a1308;
+  /* Brand: "Invitation", on dark. Ivory italic Bodoni, champagne hairlines, one garnet dot. */
+  --bg:#0d0b0c;
+  --surface:#171415;
+  --surface-2:#211c1d;
+  --ink:#f6f0e6;
+  --muted:#b8aea3;
+  --line:#2f2829;
+  --gilt:#cfb07a;
+  --gilt-ink:#17120a;
+  --garnet:#c24a5a;
   --closing:#ee8a66;
   --opening:#8fcab4;
   --upcoming:#a7b7e2;
-  --font-display:"Cormorant Garamond","Iowan Old Style",Georgia,serif;
-  --font-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --font-body:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
   --pad:18px;
   color-scheme:dark;
 }
@@ -45,22 +51,24 @@ img{max-width:100%;display:block}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* Header */
-.top{position:sticky;top:0;z-index:20;background:rgba(15,12,16,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.top{position:sticky;top:0;z-index:20;background:rgba(13,11,12,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 .top .wrap{display:flex;align-items:center;gap:10px;height:56px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
-.brand svg{width:26px;height:26px;flex:none}
-.brand b{font-family:var(--font-display);font-weight:600;font-size:25px;letter-spacing:.01em;line-height:1}
-.brand small{display:block;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gilt);font-weight:600;margin-top:2px}
+.brand{flex-direction:column;align-items:flex-start;gap:3px}
+.brand b{font-family:var(--font-display);font-style:italic;font-weight:400;font-size:27px;line-height:1}
+.brand b i{color:var(--garnet);font-style:normal}
+.brand small{display:flex;align-items:center;gap:7px;font-size:9px;letter-spacing:.42em;text-transform:uppercase;color:var(--gilt);font-weight:500}
+.brand small::before,.brand small::after{content:"";width:14px;height:1px;background:var(--gilt)}
 .icon-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1px solid transparent;background:none;cursor:pointer;text-decoration:none}
 .icon-btn:hover{border-color:var(--line)}
 .icon-btn svg{width:22px;height:22px}
 .badge{position:absolute;top:6px;right:5px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--gilt);color:var(--gilt-ink);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
 
 /* Type */
-h1,h2,h3{font-family:var(--font-display);font-weight:600;margin:0;text-wrap:balance;line-height:1.08}
-h1{font-size:clamp(36px,9vw,60px)}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;margin:0;text-wrap:balance;line-height:1.08}
+h1{font-size:clamp(34px,8.6vw,58px);font-style:italic;font-weight:400}
 h2{font-size:28px}
-.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gilt);font-weight:600}
+.eyebrow{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--gilt);font-weight:600}
 .muted{color:var(--muted)}
 .section{padding:28px 0 8px}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
@@ -82,8 +90,8 @@ h2{font-size:28px}
 .art{position:relative;background:var(--surface-2);overflow:hidden}
 .art img{width:100%;height:100%;object-fit:cover}
 .art .fallback{position:absolute;inset:0;display:flex;align-items:flex-end;padding:16px;background:radial-gradient(120% 90% at 20% 10%,rgba(255,255,255,.10),transparent 55%),linear-gradient(160deg,var(--tone,#3d2a4a),#0f0c10 92%)}
-.art .fallback span{font-family:var(--font-display);font-style:italic;font-size:64px;line-height:.8;color:rgba(241,235,225,.85)}
-.art .fallback i{position:absolute;inset:12px;border:1px solid rgba(212,173,98,.35)}
+.art .fallback span{font-family:var(--font-display);font-style:italic;font-size:64px;line-height:.8;color:rgba(246,240,230,.85)}
+.art .fallback i{position:absolute;inset:12px;border:1px solid rgba(207,176,122,.35)}
 .art .credit{position:absolute;right:8px;bottom:8px;font-size:10px;background:rgba(0,0,0,.55);color:#e8e0d4;padding:2px 6px;border-radius:4px}
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--c,var(--gilt))}
 .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,var(--gilt))}
@@ -93,9 +101,9 @@ h2{font-size:28px}
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .tile{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1.1;text-decoration:none;border:1px solid var(--line);display:block}
 .tile .art{position:absolute;inset:0}
-.tile .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,12,16,0) 35%,rgba(15,12,16,.92))}
+.tile .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,12,16,0) 35%,rgba(13,11,12,.92))}
 .tile .label{position:absolute;left:12px;right:12px;bottom:12px}
-.tile .label b{display:block;font-family:var(--font-display);font-size:23px;font-weight:600;line-height:1.05}
+.tile .label b{display:block;font-family:var(--font-display);font-style:italic;font-size:23px;font-weight:400;line-height:1.05}
 .tile .label span{font-size:13px;color:var(--muted)}
 .tile:hover{border-color:var(--gilt)}
 .tile .fallback span{display:none}
@@ -117,7 +125,7 @@ h2{font-size:28px}
 .card h3{font-size:25px;cursor:pointer}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted)}
-.tag.g{color:var(--gilt);border-color:rgba(212,173,98,.45)}
+.tag.g{color:var(--gilt);border-color:rgba(207,176,122,.45)}
 .dialogue{font-size:14px;border-left:2px solid var(--gilt);padding:4px 10px;color:#ddd4c7}
 .dialogue b{color:var(--gilt);font-weight:600}
 .actions{display:flex;gap:8px;padding:10px 12px 14px}
@@ -166,7 +174,7 @@ footer .cols{display:grid;gap:18px}
 footer h3{font-size:20px;color:var(--ink);margin-bottom:4px}
 .perm{display:grid;gap:10px}
 .perm div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
-.perm b{font-family:var(--font-display);font-size:20px;display:block}
+.perm b{font-family:var(--font-display);font-style:italic;font-weight:400;font-size:21px;display:block}
 
 /* Wider screens */
 @media (min-width:700px){
@@ -188,8 +196,7 @@ footer h3{font-size:20px;color:var(--ink);margin-bottom:4px}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#" aria-label="On View New York, home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="6" width="44" height="52" fill="none" stroke="#d4ad62" stroke-width="4"/><rect x="20" y="16" width="24" height="32" fill="#d4ad62"/></svg>
-      <span><b>On View</b><small>New York</small></span>
+      <b>On View<i>.</i></b><small>New York</small>
     </a>
     <a class="icon-btn" href="#search" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
     <a class="icon-btn" href="#saved" aria-label="My list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span class="badge" id="saved-count" hidden></span></a>
@@ -200,7 +207,7 @@ footer h3{font-size:20px;color:var(--ink);margin-bottom:4px}
 
 <footer>
   <div class="wrap cols">
-    <div><h3>On View New York</h3><p>Exhibitions across Manhattan, Brooklyn and Long Island City, chosen and labeled by genre. Updated every Sunday evening.</p></div>
+    <div><h3 style="font-style:italic;font-weight:400">On View<span style="color:var(--garnet)">.</span> New York</h3><p>Exhibitions across Manhattan, Brooklyn and Long Island City, chosen and labeled by genre. Updated every Sunday evening.</p></div>
     <div><h3>How shows are labeled</h3><p>Each show gets its period or movement, its medium and, where it matters, its culture or region. Living artists responding to an earlier tradition are listed as “in dialogue with” it.</p></div>
     <div><h3>Before you go</h3><p>Hours and admission change. Check the venue’s own page before you visit. Images courtesy of the venues.</p></div>
   </div>
@@ -365,7 +372,7 @@ function home(){
   const free = live.filter(s => s.free);
   return `
   <section class="intro">
-    <span class="eyebrow">Week of ${esc(fmt(AS_OF))}</span>
+    <span class="eyebrow">You are invited · Week of ${esc(fmt(AS_OF))}</span>
     <h1>What’s on view in New York</h1>
     <p>${live.length} exhibitions across Manhattan, Brooklyn and Long Island City, sorted by genre. Pick a tradition, save what you like, and share a plan with a friend.</p>
   </section>

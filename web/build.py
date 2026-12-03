@@ -166,32 +166,35 @@ def build_email(shows, meta, cfg, today, published):
                  f"Opens {fmt(s['start'])}" if s.get("start") else s.get("tba") or "Dates on venue site")
         tags = " · ".join(s["genres"][:3])
         btn = ("" if s.get("tba") else
-               f'<a href="{e(cal_link(s, today))}" style="display:inline-block;background:#cfa860;color:#1a140a;'
+               f'<a href="{e(cal_link(s, today))}" style="display:inline-block;background:#cfb07a;color:#1a140a;'
                f'text-decoration:none;font-weight:600;padding:6px 12px;border-radius:6px;margin-right:8px">I&rsquo;m in</a>')
-        return (f'<tr><td style="padding:14px 0;border-bottom:1px solid #3a3340">'
-                f'<div style="font-family:Georgia,serif;font-size:19px;color:#efe8dd">{e(s["title"])}</div>'
+        return (f'<tr><td style="padding:14px 0;border-bottom:1px solid #2f2829">'
+                f'<div style="font-family:Georgia,serif;font-size:19px;color:#f6f0e6">{e(s["title"])}</div>'
                 f'<div style="color:#a69c94;font-size:13px;margin:2px 0 6px">{e(s["venue"])} · {e(s["hood"])} · {e(dates)}'
                 f'{(" · " + e(note)) if note else ""}</div>'
-                f'<div style="color:#cfa860;font-size:12px;margin-bottom:6px">{e(tags)}</div>'
+                f'<div style="color:#cfb07a;font-size:12px;margin-bottom:6px">{e(tags)}</div>'
                 f'<div style="color:#d8d0c5;font-size:14px;margin-bottom:8px">{e(s["blurb"][:220])}</div>'
-                f'{btn}<a href="{e(s["url"])}" style="color:#cfa860;font-size:13px">Venue page</a></td></tr>')
+                f'{btn}<a href="{e(s["url"])}" style="color:#cfb07a;font-size:13px">Venue page</a></td></tr>')
 
     def section(title, items, note_fn=lambda s: ""):
         if not items:
             return ""
         rows = "".join(item(s, note_fn(s)) for s in items[:12])
-        return (f'<h2 style="font-family:Georgia,serif;color:#cfa860;font-weight:normal;font-size:24px;margin:28px 0 4px">'
+        return (f'<h2 style="font-family:Georgia,serif;color:#cfb07a;font-weight:normal;font-size:24px;margin:28px 0 4px">'
                 f'{e(title)}</h2><table width="100%" cellpadding="0" cellspacing="0">{rows}</table>')
 
     site_url = cfg.get("site_url", "")
     body = (
-        '<div style="background:#110e13;padding:24px;font-family:Helvetica,Arial,sans-serif">'
+        '<div style="background:#0d0b0c;padding:24px;font-family:Helvetica,Arial,sans-serif">'
         '<div style="max-width:640px;margin:0 auto">'
-        f'<div style="color:#cfa860;font-size:12px;letter-spacing:.14em;text-transform:uppercase">On View New York · {fmt(today.isoformat())}</div>'
-        f'<h1 style="font-family:Georgia,serif;color:#efe8dd;font-weight:normal;font-size:34px;margin:6px 0">This week in art</h1>'
-        f'<p style="color:#a69c94;font-size:14px">{len(shows)} exhibitions on the site. Tap <b style="color:#efe8dd">I&rsquo;m in</b> '
+        f'<div style="text-align:center;padding:8px 0 18px;border-bottom:1px solid #2f2829">'
+        f'<div style="color:#cfb07a;font-size:11px;letter-spacing:.42em">YOU ARE INVITED</div>'
+        f'<div style="font-family:Didot,\'Bodoni 72\',Georgia,serif;font-style:italic;color:#f6f0e6;font-size:46px;line-height:1.1;margin:8px 0 4px">On View<span style="color:#c24a5a;font-style:normal">.</span></div>'
+        f'<div style="color:#f6f0e6;font-size:11px;letter-spacing:.42em">NEW YORK &middot; {fmt(today.isoformat()).upper()}</div></div>'
+        f'<h1 style="font-family:Didot,\'Bodoni 72\',Georgia,serif;font-style:italic;color:#f6f0e6;font-weight:normal;font-size:30px;margin:22px 0 6px">This week in art</h1>'
+        f'<p style="color:#a69c94;font-size:14px">{len(shows)} exhibitions on the site. Tap <b style="color:#f6f0e6">I&rsquo;m in</b> '
         'to open a calendar hold you can adjust before saving. '
-        + (f'<a href="{e(site_url)}" style="color:#cfa860">Open the full site</a>.' if site_url else "") + "</p>"
+        + (f'<a href="{e(site_url)}" style="color:#cfb07a">Open the full site</a>.' if site_url else "") + "</p>"
         + section("Picks for you", picks)
         + section("Opening this week", opening)
         + section("Closing within two weeks", sorted(closing, key=lambda s: s["end"]))
