@@ -526,5 +526,124 @@
   "image": null,
   "reason": "no show page",
   "checked": "2026-12-03"
+ },
+ "forum--the-holiday-show": {
+  "image": null,
+  "credit": null,
+  "source": "https://www.forumgallery.com/exhibitions/the-holiday-show",
+  "checked": "2026-12-06"
+ },
+ "gagosian--georg-baselitz-meine-schule": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/georg-baselitz-meine-schule/1gZVX-arUK-f_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/georg-baselitz-meine-schule/",
+  "checked": "2026-12-06"
+ },
+ "moma-ps1--james-turrell": {
+  "image": "https://d1tcycker2ppj.cloudfront.net/resize=width:2048,fit:max/pC1qWLUaQrWaU7ORw0zU",
+  "credit": "Courtesy MoMA PS1",
+  "source": "https://www.momaps1.org/en/programs/123-james-turrell",
+  "checked": "2026-12-06"
+ },
+ "moma-ps1--simone-forti-dance-constructions": {
+  "image": "https://d1tcycker2ppj.cloudfront.net/resize=width:2048,fit:max/QuhXIzNpQASCvCHOLvVg",
+  "credit": "Courtesy MoMA PS1",
+  "source": "https://www.momaps1.org/en/programs/927-simone-forti-dance-constructions",
+  "checked": "2026-12-06"
+ },
+ "met--celebrating-the-year-of-the-horse": {
+  "image": null,
+  "reason": "HTTP 429",
+  "checked": "2026-12-06"
+ },
+ "met--the-face-of-life-modern-portraits-at-the-met": {
+  "image": null,
+  "reason": "HTTP 429",
+  "checked": "2026-12-06"
+ },
+ "met--small-trades-real-and-imagined-1480-1950": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-06"
+ },
+ "met--the-genesis-facade-commission-danh-vo": {
+  "image": null,
+  "reason": "HTTP 429",
+  "checked": "2026-12-06"
+ },
+ "met--the-great-hall-commission-sandra-mujinga": {
+  "image": null,
+  "reason": "HTTP 429",
+  "checked": "2026-12-06"
+ },
+ "met--rembrandt-and-the-ancients": {
+  "image": null,
+  "reason": "HTTP 429",
+  "checked": "2026-12-06"
+ },
+ "moma--na-mira-no-smoking": {
+  "image": null,
+  "credit": null,
+  "source": "https://press.moma.org/film-media/na-mira-no-smoking/",
+  "checked": "2026-12-06"
+ },
+ "moma--hyundai-card-first-look-r-buckminster-fuller": {
+  "image": null,
+  "reason": "HTTP 403",
+  "checked": "2026-12-06"
+ },
+ "moma--hyundai-card-first-look-sheree-hovsepian": {
+  "image": null,
+  "reason": "HTTP 403",
+  "checked": "2026-12-06"
+ },
+ "moma--the-modern-window-sofia-sinibaldi": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-06"
+ },
+ "moma--william-h-johnson-up-north-down-south": {
+  "image": null,
+  "credit": null,
+  "source": "https://press.moma.org/exhibition/william-h-johnson-up-north-down-south/",
+  "checked": "2026-12-06"
+ },
+ "moma--ana-mendieta-a-retrospective": {
+  "image": null,
+  "credit": null,
+  "source": "https://press.moma.org/exhibition/mendieta/",
+  "checked": "2026-12-06"
+ },
+ "frick--vilhelm-hammershoi-pictures-from-home": {
+  "image": null,
+  "credit": null,
+  "source": "https://www.frick.org/exhibitions/hammershoi",
+  "checked": "2026-12-06"
+ },
+ "morgan--a-generous-bequest": {
+  "image": null,
+  "reason": "HTTP 403",
+  "checked": "2026-12-06"
+ },
+ "morgan--forest-floor-still-lives": {
+  "image": null,
+  "reason": "HTTP 403",
+  "checked": "2026-12-06"
+ },
+ "brooklyn-museum--michael-richards-free-f-all": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-06"
+ },
+ "brooklyn-museum--mika-ninagawa-feel-the-flow-ers": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-06"
+ },
+ "sothebys--les-lalanne-beyond-imagination": {
+  "image": null,
+  "credit": null,
+  "source": "https://www.sothebys.com/en/digital-catalogues/les-lalanne-beyond-imagination",
+  "checked": "2026-12-06"
  }
 }
