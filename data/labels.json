@@ -282,7 +282,8 @@
    "Painting"
   ],
   "related": [],
-  "blurb": "Goncharova, Kandinsky, Marc and others remaking painting in the early 20th century."
+  "blurb": "Goncharova, Kandinsky, Marc and others remaking painting in the early 20th century.",
+  "start_date": "2025-07-25"
  },
  "guggenheim--guggenheim-pop-1960-to-now": {
   "genres": [
@@ -1130,5 +1131,258 @@
    "Sculpture"
   ],
   "related": []
+ },
+ "forum--the-holiday-show": {
+  "genres": [
+   "Contemporary realism"
+  ],
+  "media": [
+   "Painting",
+   "Sculpture"
+  ],
+  "related": [],
+  "blurb": "Forum Gallery's annual holiday group exhibition of works by its artists."
+ },
+ "gagosian--georg-baselitz-meine-schule": {
+  "genres": [
+   "Contemporary painting"
+  ],
+  "media": [
+   "Painting",
+   "Sculpture"
+  ],
+  "related": [
+   {
+    "genre": "Expressionism",
+    "note": "Baselitz's inverted figures grow out of German Expressionist painting"
+   }
+  ],
+  "blurb": "Gold-ground paintings with inverted self-portraits, two paintings about Baselitz's childhood schoolhouse, and bronze sculptures, at 555 West 24th Street."
+ },
+ "henoch--art-miami-2026-am-122": {
+  "hide": true
+ },
+ "moma-ps1--homeroom": {
+  "hide": true
+ },
+ "moma-ps1--james-turrell": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Installation"
+  ],
+  "related": [],
+  "blurb": "Meeting, Turrell's Skyspace, on long-term view; open Thursday to Monday from noon until sunset, closed in bad weather.",
+  "tba": "Long-term installation",
+  "ongoing": true,
+  "title": "James Turrell: Meeting"
+ },
+ "moma-ps1--simone-forti-dance-constructions": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Performance"
+  ],
+  "related": [],
+  "blurb": "Simone Forti's Dance Constructions, listed by MoMA PS1 as ongoing; check the venue page for activation times.",
+  "tba": "Ongoing · check activation times",
+  "ongoing": true
+ },
+ "met--celebrating-the-year-of-the-horse": {
+  "genres": [
+   "East Asian"
+  ],
+  "media": [
+   "Decorative arts",
+   "Works on paper"
+  ],
+  "related": []
+ },
+ "met--the-face-of-life-modern-portraits-at-the-met": {
+  "genres": [
+   "Modernism"
+  ],
+  "media": [
+   "Painting",
+   "Works on paper"
+  ],
+  "related": [],
+  "tba": "On view now",
+  "ongoing": true
+ },
+ "met--small-trades-real-and-imagined-1480-1950": {
+  "genres": [
+   "Renaissance",
+   "Baroque",
+   "Realism (19th c.)"
+  ],
+  "media": [
+   "Painting",
+   "Works on paper"
+  ],
+  "related": []
+ },
+ "met--the-genesis-facade-commission-danh-vo": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Sculpture"
+  ],
+  "related": []
+ },
+ "met--the-great-hall-commission-sandra-mujinga": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Sculpture"
+  ],
+  "related": []
+ },
+ "met--rembrandt-and-the-ancients": {
+  "genres": [
+   "Dutch Golden Age",
+   "Baroque"
+  ],
+  "media": [
+   "Painting",
+   "Works on paper"
+  ],
+  "related": [
+   {
+    "genre": "Ancient",
+    "note": "Rembrandt's borrowings from Greek and Roman history and myth"
+   }
+  ]
+ },
+ "moma--na-mira-no-smoking": {
+  "genres": [
+   "Video & new media",
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Video",
+   "Installation"
+  ],
+  "related": []
+ },
+ "moma--hyundai-card-first-look-r-buckminster-fuller": {
+  "genres": [
+   "Design & architecture"
+  ],
+  "media": [
+   "Works on paper"
+  ],
+  "related": []
+ },
+ "moma--hyundai-card-first-look-sheree-hovsepian": {
+  "genres": [
+   "Photography",
+   "Contemporary painting"
+  ],
+  "media": [
+   "Photography"
+  ],
+  "related": []
+ },
+ "moma--the-modern-window-sofia-sinibaldi": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Installation"
+  ],
+  "related": []
+ },
+ "moma--william-h-johnson-up-north-down-south": {
+  "genres": [
+   "Modernism"
+  ],
+  "media": [
+   "Painting",
+   "Works on paper"
+  ],
+  "related": []
+ },
+ "moma--ana-mendieta-a-retrospective": {
+  "genres": [
+   "Conceptual & installation",
+   "Latin American"
+  ],
+  "media": [
+   "Photography",
+   "Video",
+   "Performance",
+   "Sculpture"
+  ],
+  "related": []
+ },
+ "frick--vilhelm-hammershoi-pictures-from-home": {
+  "genres": [
+   "Symbolism"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": [
+   {
+    "genre": "Dutch Golden Age",
+    "note": "his quiet interiors echo Vermeer and de Hooch"
+   }
+  ]
+ },
+ "morgan--a-generous-bequest": {
+  "genres": [
+   "Medieval"
+  ],
+  "media": [
+   "Books & manuscripts"
+  ],
+  "related": []
+ },
+ "morgan--forest-floor-still-lives": {
+  "genres": [
+   "Romanticism"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "brooklyn-museum--michael-richards-free-f-all": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Sculpture"
+  ],
+  "related": []
+ },
+ "brooklyn-museum--mika-ninagawa-feel-the-flow-ers": {
+  "genres": [
+   "Photography",
+   "Japanese"
+  ],
+  "media": [
+   "Photography",
+   "Installation"
+  ],
+  "related": []
+ },
+ "sothebys--les-lalanne-beyond-imagination": {
+  "genres": [
+   "Decorative arts",
+   "Modern sculpture"
+  ],
+  "media": [
+   "Sculpture",
+   "Decorative arts"
+  ],
+  "related": [],
+  "tba": "Early Dec, before the Dec 8 sale",
+  "hours": "See venue · at the Breuer, 945 Madison Ave"
  }
 }
