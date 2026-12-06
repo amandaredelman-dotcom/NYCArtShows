@@ -1,19 +1,7 @@
 {
- "fingerprint": "3387568daa7ce5b83bc0381462e3e609313cd869fa4076a0321c615914c4fbce",
- "checked": "2026-11-22",
+ "fingerprint": "dc34dc79879c3c395cee474019173e891bbc6311b2b88830ff4ffd0bf36f2bff",
+ "checked": "2026-12-06",
  "shows": [
-  {
-   "key": "siena-the-art-of-bronze-1450-1500",
-   "title": "Siena: The Art of Bronze, 1450–1500",
-   "artists": [],
-   "start_date": "2026-10-15",
-   "end_date": "2027-01-18",
-   "dates_as_written": "October 15, 2026 to January 18, 2027",
-   "summary": "The Frick Collection presents an exhibition focusing on Siena as a center of artistic excellence and technical innovation in bronze sculpture during the Italian Renaissance.",
-   "url": "https://www.frick.org/exhibitions/siena",
-   "source": "ai",
-   "needs_check": false
-  },
   {
    "key": "kent-monkman-officer-and-laughing-girl",
    "title": "Kent Monkman: Officer and Laughing Girl",
@@ -21,8 +9,20 @@
    "start_date": "2026-11-12",
    "end_date": "2027-02-22",
    "dates_as_written": "November 12, 2026 to February 22, 2027",
-   "summary": "The Frick Collection presents a new installation of paintings by Kent Monkman, exploring historic European art and narratives from an Indigenous perspective.",
+   "summary": "The Frick Collection presents an exhibition by contemporary artist Kent Monkman, exploring themes of global trade and colonization through a reinterpretation of a Vermeer painting.",
    "url": "https://www.frick.org/exhibitions/monkman",
+   "source": "ai",
+   "needs_check": false
+  },
+  {
+   "key": "siena-the-art-of-bronze-1450-1500",
+   "title": "Siena: The Art of Bronze, 1450–1500",
+   "artists": [],
+   "start_date": "2026-10-15",
+   "end_date": "2027-01-17",
+   "dates_as_written": "October 15, 2026 to January 17, 2027",
+   "summary": "An exhibition focusing on Sienese bronze sculpture during the Italian Renaissance, featuring works from Tuscany.",
+   "url": "https://www.frick.org/exhibitions/siena",
    "source": "ai",
    "needs_check": false
   }

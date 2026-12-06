@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-11-29T09:52:30+00:00",
+ "generated_at": "2026-12-06T09:53:05+00:00",
  "model": "qwen2.5:3b",
  "venues_scanned": 22,
- "show_count": 26,
+ "show_count": 32,
  "unreachable": [
-  "colnaghi",
   "zwirner",
-  "sculpturecenter",
+  "christies",
   "morgan",
   "pioneer-works",
   "moma",
   "sothebys"
  ],
- "needs_check": 3,
- "minutes": 2.4,
+ "needs_check": 6,
+ "minutes": 3.8,
  "venues": [
   {
    "venue": "The Met Fifth Avenue",
@@ -40,10 +39,12 @@
   {
    "venue": "Colnaghi New York",
    "id": "colnaghi",
-   "status": "no_shows_found",
-   "notes": [],
+   "status": "ok",
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 0,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "David Zwirner",
@@ -59,32 +60,26 @@
   {
    "venue": "SculptureCenter",
    "id": "sculpturecenter",
-   "status": "no_shows_found",
-   "notes": [
-    "https://www.sculpture-center.org/: little text, retried in browser"
-   ],
-   "shows": 0,
+   "status": "ok",
+   "notes": [],
+   "shows": 3,
    "changed": true
   },
   {
    "venue": "Christie's Rockefeller Center",
    "id": "christies",
-   "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
+   "status": "no_shows_found",
+   "notes": [],
    "shows": 0,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "The Frick Collection",
    "id": "frick",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
+   "notes": [],
    "shows": 2,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "Solomon R. Guggenheim Museum",
@@ -110,11 +105,9 @@
    "venue": "Gagosian",
    "id": "gagosian",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
-   "shows": 2,
-   "changed": false
+   "notes": [],
+   "shows": 3,
+   "changed": true
   },
   {
    "venue": "Brooklyn Museum",
@@ -165,32 +158,29 @@
    "venue": "Gallery Henoch",
    "id": "henoch",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
+   "notes": [],
    "shows": 1,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "MoMA PS1",
    "id": "moma-ps1",
    "status": "ok",
    "notes": [
-    "page unchanged since last scan; reused results"
+    "dropped 'Teresa Margolles At the Scene': title not found on page"
    ],
-   "shows": 9,
-   "changed": false
+   "shows": 11,
+   "changed": true
   },
   {
    "venue": "Pioneer Works",
    "id": "pioneer-works",
-   "status": "unreachable",
+   "status": "no_shows_found",
    "notes": [
-    "https://pioneerworks.org/exhibitions: little text, retried in browser",
-    "https://pioneerworks.org/exhibitions: browser: TimeoutError"
+    "https://pioneerworks.org/exhibitions: little text, retried in browser"
    ],
    "shows": 0,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "The Museum of Modern Art",

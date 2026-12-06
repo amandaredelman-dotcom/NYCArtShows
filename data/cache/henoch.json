@@ -1,16 +1,16 @@
 {
- "fingerprint": "71f8f0b0efacf1146905e10d802085dc0498b434d77039e5b0b2af1d8ef3ddbd",
- "checked": "2026-11-20",
+ "fingerprint": "73e59e22fe776732c9d6876e89501fb4be9aa368788fd9a0bea60c0d5a5e3065",
+ "checked": "2026-12-06",
  "shows": [
   {
-   "key": "liminal-spaces-eric-zener",
-   "title": "Liminal Spaces : Eric Zener",
+   "key": "art-miami-2026-am-122",
+   "title": "Art Miami 2026 : AM-122",
    "artists": [],
-   "start_date": "2026-11-12",
-   "end_date": "2026-12-05",
-   "dates_as_written": "November 12 - December 5, 2026",
-   "summary": "Gallery Henoch is currently showcasing the exhibition 'Liminal Spaces : Eric Zener', featuring works by the artist from November 12 to December 5, 2026.",
-   "url": "https://www.galleryhenoch.com/exhibitions/87-liminal-spaces-eric-zener/",
+   "start_date": "2026-12-01",
+   "end_date": null,
+   "dates_as_written": "December 1 - 6, 2026",
+   "summary": "Gallery Henoch is hosting the Art Miami 2026 fair, featuring works from various contemporary and modern artists. The fair runs from December 1 to December 6, with a VIP Preview on December 1st.",
+   "url": "https://www.galleryhenoch.com/exhibitions/90-art-miami-2026-am-122/",
    "source": "ai",
    "needs_check": false
   }

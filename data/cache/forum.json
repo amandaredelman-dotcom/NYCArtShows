@@ -1,16 +1,16 @@
 {
- "fingerprint": "a86346a0ea0fdd6bfd693d0487e2fdd16cab160e71e0452b10637befd0b41af1",
- "checked": "2026-11-29",
+ "fingerprint": "fe1c5171d304087f0831138190802f57a614fb93a84ddf309a0f7b61f5c3fbad",
+ "checked": "2026-12-06",
  "shows": [
   {
-   "key": "g-daniel-massad",
-   "title": "G. Daniel Massad",
+   "key": "the-holiday-show",
+   "title": "The Holiday Show",
    "artists": [],
-   "start_date": "2026-11-19",
+   "start_date": "2026-12-03",
    "end_date": "2027-01-08",
-   "dates_as_written": "November 19, 2026 – January 8, 2027",
-   "summary": "The Forum Gallery is currently showcasing an exhibition by G. Daniel Massad, which runs from November 19, 2026 to January 8, 2027.",
-   "url": "https://www.forumgallery.com/exhibitions/g-daniel-massad",
+   "dates_as_written": "December 3, 2026 – January 8, 2027",
+   "summary": "The Holiday Show is an upcoming exhibition at Forum Gallery scheduled to run from December 3, 2026 to January 8, 2027.",
+   "url": "https://www.forumgallery.com/exhibitions/the-holiday-show",
    "source": "ai",
    "needs_check": false
   }

@@ -1,6 +1,6 @@
 {
- "fingerprint": "83432231d6fe996d4f30bfc9b1335fc27837f425c1afd4701eb9965d0cca629e",
- "checked": "2026-11-29",
+ "fingerprint": "8c9a85d3160d20bbc61cb758d3ea132ec7f43a41edc90418e2d9dc0621b83df7",
+ "checked": "2026-12-06",
  "shows": [
   {
    "key": "a-living-vision-the-sorolla-gallery-at-100",
@@ -9,7 +9,7 @@
    "start_date": "2026-05-21",
    "end_date": "2027-05-27",
    "dates_as_written": "May 21, 2026 – May 27, 2027",
-   "summary": "The Hispanic Society Museum & Library is currently hosting an exhibition titled 'A Living Vision: the Sorolla Gallery at 100', which celebrates the 100th anniversary of the Sorolla Gallery.",
+   "summary": "The Hispanic Society Museum & Library is hosting an exhibition celebrating the 100th anniversary of the Sorolla Gallery, featuring works by Joaquín Sorolla.",
    "url": "https://hispanicsociety.org/exhibition/a-living-vision-the-sorolla-gallery-at-100/",
    "source": "ai",
    "needs_check": false
