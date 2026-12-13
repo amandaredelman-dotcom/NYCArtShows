@@ -1384,5 +1384,185 @@
   "related": [],
   "tba": "Early Dec, before the Dec 8 sale",
   "hours": "See venue · at the Breuer, 945 Madison Ave"
+ },
+ "gagosian--cady-noland": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Sculpture",
+   "Installation"
+  ],
+  "related": []
+ },
+ "gagosian--dan-flavin-european-couples": {
+  "genres": [
+   "Minimalism"
+  ],
+  "media": [
+   "Installation",
+   "Sculpture"
+  ],
+  "related": []
+ },
+ "gagosian--hao-liang-italian-journey": {
+  "genres": [
+   "Contemporary painting",
+   "East Asian"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": [
+   {
+    "genre": "Renaissance",
+    "note": "paintings drawn from the artist's travels through Italy"
+   }
+  ]
+ },
+ "gagosian--julie-curtiss-unreal": {
+  "genres": [
+   "Contemporary painting"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "gagosian--mountains": {
+  "genres": [
+   "Contemporary painting"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "gagosian--rachel-feinstein-fates": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Sculpture"
+  ],
+  "related": [
+   {
+    "genre": "Rococo",
+    "note": "her sculpture long draws on Rococo and Baroque ornament"
+   }
+  ]
+ },
+ "gagosian--richard-avedon-hollywood": {
+  "genres": [
+   "Photography"
+  ],
+  "media": [
+   "Photography"
+  ],
+  "related": []
+ },
+ "gagosian--rudolf-stingel": {
+  "genres": [
+   "Contemporary painting",
+   "Abstraction"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "gagosian--theaster-gates-surrogate": {
+  "genres": [
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Sculpture",
+   "Installation"
+  ],
+  "related": []
+ },
+ "henoch--apple-on-plate": {
+  "genres": [
+   "Contemporary realism"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "meisel--ernest-ruckle-something-for-everybody": {
+  "genres": [
+   "Contemporary realism"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "neue--austrian-masterworks-from-the-neue-galerie": {
+  "genres": [
+   "Symbolism",
+   "Expressionism",
+   "Modernism"
+  ],
+  "media": [
+   "Painting",
+   "Works on paper",
+   "Decorative arts"
+  ],
+  "related": []
+ },
+ "moma--pierre-huyghe-uumwelt": {
+  "genres": [
+   "Video & new media",
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Installation",
+   "Video"
+  ],
+  "related": []
+ },
+ "guggenheim--the-thannhauser-collection": {
+  "genres": [
+   "Impressionism",
+   "Post-Impressionism",
+   "Modernism"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "brooklyn-museum--david-hockney-a-year-in-normandie": {
+  "genres": [
+   "Contemporary painting"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": []
+ },
+ "brooklyn-museum--brooklyn-now": {
+  "genres": [
+   "Contemporary painting",
+   "Conceptual & installation"
+  ],
+  "media": [
+   "Painting",
+   "Sculpture",
+   "Installation"
+  ],
+  "related": []
+ },
+ "brooklyn-museum--goya-los-caprichos": {
+  "genres": [
+   "Romanticism",
+   "Spanish"
+  ],
+  "media": [
+   "Works on paper"
+  ],
+  "related": []
  }
 }
