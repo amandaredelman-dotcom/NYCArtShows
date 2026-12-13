@@ -1,16 +1,16 @@
 {
- "fingerprint": "aae19ff33843dc26edb82b2bab55a2cca002f9713537a40e5be69a1d19a6a0ea",
- "checked": "2026-11-20",
+ "fingerprint": "9f32e58e6d6297e3c6b9cf23e27fe24648a8672ab8e8699a6b090248f026a55b",
+ "checked": "2026-12-13",
  "shows": [
   {
-   "key": "high-definition",
-   "title": "High Definition",
+   "key": "ernest-ruckle-something-for-everybody",
+   "title": "Ernest Ruckle: Something for Everybody",
    "artists": [],
-   "start_date": "2026-11-19",
-   "end_date": "2026-12-19",
-   "dates_as_written": "19 November — 19 December, 2026",
-   "summary": "The Louis K. Meisel Gallery in Soho is currently exhibiting 'High Definition', featuring works by an artist not specified in the provided text.",
-   "url": "https://www.meiselgallery.com/exhibition/high-definition/",
+   "start_date": "2027-01-07",
+   "end_date": "2027-02-06",
+   "dates_as_written": "7 January — 6 February, 2027",
+   "summary": "The Louis K. Meisel Gallery in Soho is set to host Ernest Ruckle's exhibition 'Something for Everybody' in 2027.",
+   "url": "https://www.meiselgallery.com/exhibition/something-for-everybody/",
    "source": "ai",
    "needs_check": false
   }

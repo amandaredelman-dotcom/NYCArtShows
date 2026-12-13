@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-06T09:53:05+00:00",
+ "generated_at": "2026-12-13T10:26:49+00:00",
  "model": "qwen2.5:3b",
  "venues_scanned": 22,
- "show_count": 32,
+ "show_count": 42,
  "unreachable": [
   "zwirner",
   "christies",
   "morgan",
   "pioneer-works",
   "moma",
-  "sothebys"
+  "noguchi"
  ],
- "needs_check": 6,
- "minutes": 3.8,
+ "needs_check": 10,
+ "minutes": 4.0,
  "venues": [
   {
    "venue": "The Met Fifth Avenue",
@@ -30,11 +30,9 @@
    "venue": "Whitney Museum of American Art",
    "id": "whitney",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
-   "shows": 2,
-   "changed": false
+   "notes": [],
+   "shows": 1,
+   "changed": true
   },
   {
    "venue": "Colnaghi New York",
@@ -77,36 +75,40 @@
    "venue": "The Frick Collection",
    "id": "frick",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 2,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Solomon R. Guggenheim Museum",
    "id": "guggenheim",
    "status": "ok",
    "notes": [
-    "https://www.guggenheim.org/exhibitions: little text, retried in browser"
+    "https://www.guggenheim.org/exhibitions: little text, retried in browser",
+    "page unchanged since last scan; reused results"
    ],
    "shows": 3,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Forum Gallery",
    "id": "forum",
    "status": "ok",
    "notes": [
-    "https://www.forumgallery.com/exhibitions/: little text, retried in browser"
+    "https://www.forumgallery.com/exhibitions/: little text, retried in browser",
+    "page unchanged since last scan; reused results"
    ],
    "shows": 1,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Gagosian",
    "id": "gagosian",
    "status": "ok",
    "notes": [],
-   "shows": 3,
+   "shows": 12,
    "changed": true
   },
   {
@@ -148,11 +150,9 @@
    "venue": "Neue Galerie New York",
    "id": "neue",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
+   "notes": [],
    "shows": 3,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "Gallery Henoch",
@@ -167,20 +167,21 @@
    "id": "moma-ps1",
    "status": "ok",
    "notes": [
-    "dropped 'Teresa Margolles At the Scene': title not found on page"
+    "page unchanged since last scan; reused results"
    ],
    "shows": 11,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Pioneer Works",
    "id": "pioneer-works",
-   "status": "no_shows_found",
+   "status": "unreachable",
    "notes": [
-    "https://pioneerworks.org/exhibitions: little text, retried in browser"
+    "https://pioneerworks.org/exhibitions: little text, retried in browser",
+    "https://pioneerworks.org/exhibitions: browser: TimeoutError"
    ],
    "shows": 0,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "The Museum of Modern Art",
@@ -205,28 +206,27 @@
    "venue": "Louis K. Meisel Gallery",
    "id": "meisel",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
+   "notes": [],
    "shows": 1,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "The Noguchi Museum",
    "id": "noguchi",
-   "status": "ok",
+   "status": "no_shows_found",
    "notes": [
-    "page unchanged since last scan; reused results"
+    "https://www.noguchi.org/museum/exhibitions/: HTTP 403, retried in browser",
+    "https://www.noguchi.org/museum/exhibitions/: little text, retried in browser"
    ],
-   "shows": 1,
-   "changed": false
+   "shows": 0,
+   "changed": true
   },
   {
    "venue": "Sotheby's (Breuer Building)",
    "id": "sothebys",
-   "status": "no_shows_found",
+   "status": "ok",
    "notes": [],
-   "shows": 0,
+   "shows": 3,
    "changed": true
   }
  ]

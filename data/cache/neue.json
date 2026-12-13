@@ -1,27 +1,27 @@
 {
- "fingerprint": "7b9adb348badae5c8b2b5d301381db9dd829331c2d4e43218edc0c4c0335b38b",
- "checked": "2026-11-20",
+ "fingerprint": "5602da84e04efbad1850a390e1151c44896b013ef88a1dfb4e4ba7d19c9ebec8",
+ "checked": "2026-12-13",
  "shows": [
   {
    "key": "25th-anniversary-exhibition",
    "title": "25th Anniversary Exhibition",
    "artists": [],
-   "start_date": "2026-11-12",
+   "start_date": null,
    "end_date": "2027-01-11",
-   "dates_as_written": "Nov 12, 2026 — Jan 11, 2027",
-   "summary": "The Neue Galerie New York is hosting an exhibition celebrating its 25th anniversary, featuring works from its collection.",
+   "dates_as_written": "Through Jan 11, 2027",
+   "summary": "The Neue Galerie New York is currently showcasing an exhibition celebrating its 25th anniversary.",
    "url": "https://www.neuegalerie.org/exhibitions/25thanniversary",
    "source": "ai",
    "needs_check": false
   },
   {
-   "key": "austrian-masterworks",
-   "title": "Austrian Masterworks",
+   "key": "austrian-masterworks-from-the-neue-galerie",
+   "title": "Austrian Masterworks from the Neue Galerie",
    "artists": [],
    "start_date": "2027-01-13",
    "end_date": null,
    "dates_as_written": "Jan 13, 2027 & Onward",
-   "summary": "The Neue Galerie New York is showcasing Austrian masterworks from its collection, with an exhibition that will continue beyond January 13, 2027.",
+   "summary": "The Neue Galerie New York is featuring an exhibition of Austrian masterworks, which is currently open and will continue into the future.",
    "url": "https://www.neuegalerie.org/exhibitions/austrianmasterworks",
    "source": "ai",
    "needs_check": false
@@ -33,7 +33,7 @@
    "start_date": "2027-02-18",
    "end_date": "2027-05-24",
    "dates_as_written": "Feb 18 — May 24, 2027",
-   "summary": "The Neue Galerie New York is presenting an exhibition titled '1910: Portrait of a Year', focusing on the year 1910 and its cultural significance.",
+   "summary": "The Neue Galerie New York is presenting an exhibition titled '1910: Portrait of a Year' which runs from February 18 to May 24, 2027.",
    "url": "https://www.neuegalerie.org/exhibitions/1910",
    "source": "ai",
    "needs_check": false
