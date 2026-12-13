@@ -645,5 +645,101 @@
   "credit": null,
   "source": "https://www.sothebys.com/en/digital-catalogues/les-lalanne-beyond-imagination",
   "checked": "2026-12-06"
+ },
+ "gagosian--cady-noland": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/lee-krasner/k-RtAViAk6yO_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/lee-krasner/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--dan-flavin-european-couples": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/dan-flavin-european-couples/PhOi733fmr4d_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/dan-flavin-european-couples/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--hao-liang-italian-journey": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/hao-liang-italian-journey/7ymQS9Lytd1G_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/hao-liang-italian-journey/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--julie-curtiss-unreal": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/julie-curtiss-un-real/KE07oeYi7ofv_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/julie-curtiss-unreal/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--mountains": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/mountains/MNlpNYKiUhaC_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/mountains/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--rachel-feinstein-fates": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/rachel-feinstein/8pCQ9bVRnVHO_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/rachel-feinstein/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--richard-avedon-hollywood": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/richard-avedon-hollywood/Nr_SjfIxn4Tr_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/richard-avedon-hollywood/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--rudolf-stingel": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/rudolf-stingel/GLor3qdNPaf2_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/rudolf-stingel/",
+  "checked": "2026-12-13"
+ },
+ "gagosian--theaster-gates-surrogate": {
+  "image": "https://gagosian.com/media/images/exhibitions/2026/theaster-gates-surrogate/HHuQGjedKT1a_1200x1200.jpg",
+  "credit": "Courtesy Gagosian",
+  "source": "https://gagosian.com/exhibitions/2026/theaster-gates-surrogate/",
+  "checked": "2026-12-13"
+ },
+ "henoch--apple-on-plate": {
+  "image": "https://static-assets.artlogic.net/w_1600,h_1600,c_limit,f_auto,fl_lossy,q_auto/artlogicstorage/galleryhenoch/images/view/fc1c8d0c17ca8d63d88ca45e0cf45760j/galleryhenoch-olga-antonova-apple-on-plate-2024.jpg",
+  "credit": "Courtesy Gallery Henoch",
+  "source": "https://www.galleryhenoch.com/exhibitions/91/works/artworks-5198-olga-antonova-apple-on-plate-2024/",
+  "checked": "2026-12-13"
+ },
+ "meisel--ernest-ruckle-something-for-everybody": {
+  "image": null,
+  "reason": "HTTP 202",
+  "checked": "2026-12-13"
+ },
+ "neue--austrian-masterworks-from-the-neue-galerie": {
+  "image": "https://neue-gallery-images.b-cdn.net/c5b1eb82695a6f78a005fc9cf2268d52121172eb-3440x1946.png?rect=0,70,3440,1806&w=1200&h=630&auto=format",
+  "credit": "Courtesy Neue Galerie New York",
+  "source": "https://www.neuegalerie.org/exhibitions/austrianmasterworks",
+  "checked": "2026-12-13"
+ },
+ "moma--pierre-huyghe-uumwelt": {
+  "image": null,
+  "reason": "HTTP 403",
+  "checked": "2026-12-13"
+ },
+ "guggenheim--the-thannhauser-collection": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-13"
+ },
+ "brooklyn-museum--david-hockney-a-year-in-normandie": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-13"
+ },
+ "brooklyn-museum--brooklyn-now": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-13"
+ },
+ "brooklyn-museum--goya-los-caprichos": {
+  "image": null,
+  "reason": "no show page",
+  "checked": "2026-12-13"
  }
 }
