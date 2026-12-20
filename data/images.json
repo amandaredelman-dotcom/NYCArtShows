@@ -741,5 +741,23 @@
   "image": null,
   "reason": "no show page",
   "checked": "2026-12-13"
+ },
+ "hispanic-society--wawi-navarroza-at-the-hispanic-society": {
+  "image": "https://hispanicsociety.org/wp-content/uploads/2026/12/©Wawi-Navarroza-Sheherazade-Nine-Lives-A-Thousand-Faces-The-Burden-of-Representation-Self-Portrait-with-Artist-Frame-copy-2.jpg",
+  "credit": "Courtesy Hispanic Society Museum & Library",
+  "source": "https://hispanicsociety.org/exhibition/wawi-navarroza-at-the-hispanic-society/",
+  "checked": "2026-12-20"
+ },
+ "frick--filarete-founder-of-the-renaissance": {
+  "image": null,
+  "credit": null,
+  "source": "https://www.frick.org/exhibitions/filarete",
+  "checked": "2026-12-20"
+ },
+ "frick--vilhelm-hammersh-i-pictures-from-home": {
+  "image": null,
+  "credit": null,
+  "source": "https://www.frick.org/exhibitions/hammershoi",
+  "checked": "2026-12-20"
  }
 }
