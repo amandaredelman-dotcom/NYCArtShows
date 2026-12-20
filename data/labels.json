@@ -1145,19 +1145,15 @@
  },
  "gagosian--georg-baselitz-meine-schule": {
   "genres": [
-   "Contemporary painting"
+   "Contemporary painting",
+   "Expressionism"
   ],
   "media": [
    "Painting",
    "Sculpture"
   ],
-  "related": [
-   {
-    "genre": "Expressionism",
-    "note": "Baselitz's inverted figures grow out of German Expressionist painting"
-   }
-  ],
-  "blurb": "Gold-ground paintings with inverted self-portraits, two paintings about Baselitz's childhood schoolhouse, and bronze sculptures, at 555 West 24th Street."
+  "related": [],
+  "blurb": "Late paintings and sculptures by Georg Baselitz."
  },
  "henoch--art-miami-2026-am-122": {
   "hide": true
@@ -1532,7 +1528,9 @@
   "media": [
    "Painting"
   ],
-  "related": []
+  "related": [],
+  "blurb": "The Guggenheim's ongoing display of Impressionist, Post-Impressionist and early modern masterpieces from the Thannhauser gift.",
+  "tba": "Ongoing"
  },
  "brooklyn-museum--david-hockney-a-year-in-normandie": {
   "genres": [
@@ -1563,6 +1561,50 @@
   "media": [
    "Works on paper"
   ],
-  "related": []
+  "related": [],
+  "blurb": "Goya's satirical etchings Los Caprichos, from the Brooklyn Museum's collection.",
+  "tba": "Dates not yet published"
+ },
+ "hispanic-society--wawi-navarroza-at-the-hispanic-society": {
+  "genres": [
+   "Photography"
+  ],
+  "media": [
+   "Photography"
+  ],
+  "related": [
+   {
+    "genre": "Spanish",
+    "note": "a contemporary Filipino artist working with the Hispanic Society's collections"
+   }
+  ],
+  "blurb": "Filipino artist Wawi Navarroza's staged, richly colored photographic tableaux, shown at the Hispanic Society."
+ },
+ "frick--filarete-founder-of-the-renaissance": {
+  "genres": [
+   "Renaissance"
+  ],
+  "media": [
+   "Sculpture",
+   "Decorative arts"
+  ],
+  "related": [],
+  "blurb": "Bronzes by Antonio Averlino, called Filarete, a sculptor and architect of the early Italian Renaissance."
+ },
+ "frick--vilhelm-hammersh-i-pictures-from-home": {
+  "genres": [
+   "Symbolism",
+   "Realism (19th c.)"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": [
+   {
+    "genre": "Dutch Golden Age",
+    "note": "his quiet interiors echo 17th-century Dutch domestic painting"
+   }
+  ],
+  "blurb": "Hushed, grey-toned interiors of the Danish painter's Copenhagen apartment."
  }
 }
