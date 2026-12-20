@@ -1,6 +1,6 @@
 {
- "fingerprint": "9f32e58e6d6297e3c6b9cf23e27fe24648a8672ab8e8699a6b090248f026a55b",
- "checked": "2026-12-13",
+ "fingerprint": "9cd3b27d3313dae1bf268b458a5496b887d453392b9a8c7e9e50f339ec6e3047",
+ "checked": "2026-12-20",
  "shows": [
   {
    "key": "ernest-ruckle-something-for-everybody",
@@ -9,7 +9,7 @@
    "start_date": "2027-01-07",
    "end_date": "2027-02-06",
    "dates_as_written": "7 January — 6 February, 2027",
-   "summary": "The Louis K. Meisel Gallery in Soho is set to host Ernest Ruckle's exhibition 'Something for Everybody' in 2027.",
+   "summary": "The Louis K. Meisel Gallery has announced an upcoming exhibition featuring Ernest Ruckle's artwork, scheduled to run from January 7 to February 6, 2027.",
    "url": "https://www.meiselgallery.com/exhibition/something-for-everybody/",
    "source": "ai",
    "needs_check": false

@@ -1,42 +1,5 @@
 {
- "fingerprint": "4f4e4087c7115c30b0ee310a3347d729330f7e525737b23d0e7e22c6b9e168c1",
- "checked": "2026-12-13",
- "shows": [
-  {
-   "key": "old-masters-in-new-york",
-   "title": "Old Masters in New York",
-   "artists": [],
-   "start_date": "2026-02-15",
-   "end_date": "2027-01-18",
-   "dates_as_written": "February 15, 2026–January 18, 2027",
-   "summary": "Sotheby's presents Old Masters in New York, featuring a collection of masterworks spanning from the third millennium B.C. to the 19th century.",
-   "url": "https://www.sothebys.com/en/buy/auction/2026/master-drawings-from-the-collection-of-diane-a-nixon",
-   "source": "ai",
-   "needs_check": true
-  },
-  {
-   "key": "master-paintings-works-of-art-part-i",
-   "title": "Master Paintings & Works of Art Part I",
-   "artists": [],
-   "start_date": "2026-02-15",
-   "end_date": "2027-01-18",
-   "dates_as_written": "February 15, 2026–January 18, 2027",
-   "summary": "This year's Master Paintings & Works of Art Part I sale features works of exceptional rarity and provenance, including Antonello da Messina's double-sided Ecce Homo and a Rembrandt drawing.",
-   "url": "https://www.sothebys.com/en/buy/auction/2026/master-paintings-sculpture-part-i",
-   "source": "ai",
-   "needs_check": true
-  },
-  {
-   "key": "master-works-on-paper-from-five-centuries",
-   "title": "Master Works on Paper from Five Centuries",
-   "artists": [],
-   "start_date": "2026-02-15",
-   "end_date": "2027-01-18",
-   "dates_as_written": "February 15, 2026–January 18, 2027",
-   "summary": "The highly anticipated Master Works on Paper from Five Centuries sale features a Rembrandt drawing, including a Young Lion Resting by Rembrandt.",
-   "url": "https://www.sothebys.com/en/buy/auction/2026/master-works-on-paper-from-five-centuries",
-   "source": "ai",
-   "needs_check": true
-  }
- ]
+ "fingerprint": "ed26a698506da0a976703ce0f003024e05aafdd92c05c46f3a0d0ebe6f8395e0",
+ "checked": "2026-12-20",
+ "shows": []
 }

@@ -1,18 +1,19 @@
 {
- "generated_at": "2026-12-13T10:26:49+00:00",
+ "generated_at": "2026-12-20T09:44:28+00:00",
  "model": "qwen2.5:3b",
  "venues_scanned": 22,
- "show_count": 42,
+ "show_count": 22,
  "unreachable": [
   "zwirner",
-  "christies",
+  "gagosian",
   "morgan",
   "pioneer-works",
   "moma",
-  "noguchi"
+  "noguchi",
+  "sothebys"
  ],
- "needs_check": 10,
- "minutes": 4.0,
+ "needs_check": 2,
+ "minutes": 13.6,
  "venues": [
   {
    "venue": "The Met Fifth Avenue",
@@ -30,9 +31,11 @@
    "venue": "Whitney Museum of American Art",
    "id": "whitney",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 1,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Colnaghi New York",
@@ -59,38 +62,39 @@
    "venue": "SculptureCenter",
    "id": "sculpturecenter",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 3,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Christie's Rockefeller Center",
    "id": "christies",
-   "status": "no_shows_found",
-   "notes": [],
+   "status": "ok",
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 0,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "The Frick Collection",
    "id": "frick",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
-   "shows": 2,
-   "changed": false
+   "notes": [],
+   "shows": 6,
+   "changed": true
   },
   {
    "venue": "Solomon R. Guggenheim Museum",
    "id": "guggenheim",
    "status": "ok",
    "notes": [
-    "https://www.guggenheim.org/exhibitions: little text, retried in browser",
-    "page unchanged since last scan; reused results"
+    "https://www.guggenheim.org/exhibitions: little text, retried in browser"
    ],
    "shows": 3,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "Forum Gallery",
@@ -106,9 +110,11 @@
   {
    "venue": "Gagosian",
    "id": "gagosian",
-   "status": "ok",
-   "notes": [],
-   "shows": 12,
+   "status": "ai_error",
+   "notes": [
+    "https://gagosian.com/exhibitions/: AI could not read page (ReadTimeout)"
+   ],
+   "shows": 0,
    "changed": true
   },
   {
@@ -150,27 +156,29 @@
    "venue": "Neue Galerie New York",
    "id": "neue",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 3,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Gallery Henoch",
    "id": "henoch",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 1,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "MoMA PS1",
    "id": "moma-ps1",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
-   "shows": 11,
-   "changed": false
+   "notes": [],
+   "shows": 2,
+   "changed": true
   },
   {
    "venue": "Pioneer Works",
@@ -206,7 +214,10 @@
    "venue": "Louis K. Meisel Gallery",
    "id": "meisel",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "https://meiselgallery.com/exhibitions/: HTTP 202, retried in browser",
+    "https://meiselgallery.com/exhibitions/: little text, retried in browser"
+   ],
    "shows": 1,
    "changed": true
   },
@@ -224,9 +235,9 @@
   {
    "venue": "Sotheby's (Breuer Building)",
    "id": "sothebys",
-   "status": "ok",
+   "status": "no_shows_found",
    "notes": [],
-   "shows": 3,
+   "shows": 0,
    "changed": true
   }
  ]

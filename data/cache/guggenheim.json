@@ -1,6 +1,6 @@
 {
- "fingerprint": "9dc4677935c0be232c82e9465e3af2a43d1b642497082bbc70cbd60007200f2c",
- "checked": "2026-12-06",
+ "fingerprint": "85e10874f58415185603af513211f36294e2d56e95125a50d0f7a33985609460",
+ "checked": "2026-12-20",
  "shows": [
   {
    "key": "taryn-simon-father-country-i-do-love-you",
@@ -9,7 +9,7 @@
    "start_date": "2026-09-18",
    "end_date": "2027-03-14",
    "dates_as_written": "September 18, 2026–March 14, 2027",
-   "summary": "The Solomon R. Guggenheim Museum presents an interactive installation by Taryn Simon featuring never-before-seen photographs, text, video, and sculpture.",
+   "summary": "The Solomon R. Guggenheim Museum hosts an interactive installation by Taryn Simon featuring never-before-seen photographs, text, video, and sculpture.",
    "url": "https://www.guggenheim.org/exhibition/taryn-simon",
    "source": "ai",
    "needs_check": false
@@ -31,8 +31,8 @@
    "title": "Collection in Focus | Modern European Currents",
    "artists": [],
    "start_date": "2025-07-15",
-   "end_date": "2027-01-10",
-   "dates_as_written": "July 15, 2025–January 10, 2027",
+   "end_date": "2027-03-14",
+   "dates_as_written": "July 15, 2025–March 14, 2027",
    "summary": "See how artists like Natalia Goncharova, Vasily Kandinsky, and Franz Marc transformed painting in the early 20th century.",
    "url": "https://www.guggenheim.org/exhibition/collection-in-focus-modern-european-currents",
    "source": "ai",

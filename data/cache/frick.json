@@ -1,6 +1,6 @@
 {
- "fingerprint": "dc34dc79879c3c395cee474019173e891bbc6311b2b88830ff4ffd0bf36f2bff",
- "checked": "2026-12-06",
+ "fingerprint": "bd0e9928dfc1598a514c91162d2a26fa9c23abff301506e1eb7fa4487e28bd77",
+ "checked": "2026-12-20",
  "shows": [
   {
    "key": "kent-monkman-officer-and-laughing-girl",
@@ -9,7 +9,7 @@
    "start_date": "2026-11-12",
    "end_date": "2027-02-22",
    "dates_as_written": "November 12, 2026 to February 22, 2027",
-   "summary": "The Frick Collection presents an exhibition by contemporary artist Kent Monkman, exploring themes of global trade and colonization through a reinterpretation of a Vermeer painting.",
+   "summary": "The Frick Collection presents an exhibition featuring new paintings by Kent Monkman, exploring themes of global trade and colonization through a reinterpretation of a Vermeer painting.",
    "url": "https://www.frick.org/exhibitions/monkman",
    "source": "ai",
    "needs_check": false
@@ -21,8 +21,56 @@
    "start_date": "2026-10-15",
    "end_date": "2027-01-17",
    "dates_as_written": "October 15, 2026 to January 17, 2027",
-   "summary": "An exhibition focusing on Sienese bronze sculpture during the Italian Renaissance, featuring works from Tuscany.",
+   "summary": "The Frick Collection hosts an exhibition focusing on Siena as a center of artistic excellence in bronze sculpture during the Italian Renaissance.",
    "url": "https://www.frick.org/exhibitions/siena",
+   "source": "ai",
+   "needs_check": false
+  },
+  {
+   "key": "painting-with-fire-susanne-de-court-and-the-art-of-enamel",
+   "title": "Painting with Fire: Susanne de Court and the Art of Enamel",
+   "artists": [],
+   "start_date": "2027-04-08",
+   "end_date": "2027-07-12",
+   "dates_as_written": "April 8, 2027 to July 12, 2027",
+   "summary": "The Frick Collection will present the first exhibition dedicated to the French enameler Susanne de Court, showcasing her signed works.",
+   "url": "https://www.frick.org/exhibitions/de_court",
+   "source": "ai",
+   "needs_check": false
+  },
+  {
+   "key": "imagined-lives-alison-watt-at-the-frick",
+   "title": "Imagined Lives: Alison Watt at the Frick",
+   "artists": [],
+   "start_date": "2027-04-28",
+   "end_date": "2027-08-02",
+   "dates_as_written": "April 28, 2027 to August 2, 2027",
+   "summary": "The Frick Collection will host an exhibition celebrating the artistic dialogue between contemporary British painter Alison Watt and seventeenth-century Flemish artist Anthony van Dyck.",
+   "url": "https://www.frick.org/exhibitions/watt",
+   "source": "ai",
+   "needs_check": false
+  },
+  {
+   "key": "filarete-founder-of-the-renaissance",
+   "title": "Filarete: Founder of the Renaissance",
+   "artists": [],
+   "start_date": "2027-10-13",
+   "end_date": "2028-01-10",
+   "dates_as_written": "October 13, 2027 to January 10, 2028",
+   "summary": "This exhibition explores the bronze production of Antonio Averlino, a sculptor of the early Italian Renaissance.",
+   "url": "https://www.frick.org/exhibitions/filarete",
+   "source": "ai",
+   "needs_check": false
+  },
+  {
+   "key": "vilhelm-hammersh-i-pictures-from-home",
+   "title": "Vilhelm Hammershøi: Pictures from Home",
+   "artists": [],
+   "start_date": "2027-11-11",
+   "end_date": "2028-02-14",
+   "dates_as_written": "November 11, 2027 to February 14, 2028",
+   "summary": "The first major North American exhibition devoted to Vilhelm Hammershøi's work in more than a decade, focusing on his apartment paintings.",
+   "url": "https://www.frick.org/exhibitions/hammershoi",
    "source": "ai",
    "needs_check": false
   }

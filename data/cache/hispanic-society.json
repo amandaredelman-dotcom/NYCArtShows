@@ -1,16 +1,16 @@
 {
- "fingerprint": "b42e9d30561d80d27dabc465e0fce4042a2889655ebc73aafa5e2af7751a2d20",
- "checked": "2026-12-13",
+ "fingerprint": "1f2a2b92e7b3fd54b5cae9df7520447906f9c408220fda8b860d923c52d3505e",
+ "checked": "2026-12-20",
  "shows": [
   {
-   "key": "a-living-vision-the-sorolla-gallery-at-100",
-   "title": "A Living Vision: the Sorolla Gallery at 100",
+   "key": "wawi-navarroza-at-the-hispanic-society",
+   "title": "Wawi Navarroza at the Hispanic Society",
    "artists": [],
-   "start_date": "2026-05-21",
-   "end_date": "2027-05-27",
-   "dates_as_written": "May 21, 2026 – May 27, 2027",
-   "summary": "The Hispanic Society Museum & Library is hosting an exhibition celebrating the 100th anniversary of the Sorolla Gallery, featuring works by Joaquín Sorolla.",
-   "url": "https://hispanicsociety.org/exhibition/a-living-vision-the-sorolla-gallery-at-100/",
+   "start_date": "2027-04-29",
+   "end_date": "2027-08-08",
+   "dates_as_written": "April 29, 2027 – August 8, 2027",
+   "summary": "The Hispanic Society Museum & Library is set to host an upcoming exhibition featuring works by Wawi Navarroza from April 29, 2027 to August 8, 2027.",
+   "url": "https://hispanicsociety.org/exhibition/wawi-navarroza-at-the-hispanic-society/",
    "source": "ai",
    "needs_check": false
   }
