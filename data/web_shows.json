@@ -1,29 +1,5 @@
 [
  {
-  "id": "sothebys--les-lalanne-beyond-imagination",
-  "venue_id": "sothebys",
-  "title": "Les Lalanne: Beyond Imagination (pre-sale exhibition)",
-  "start_date": null,
-  "end_date": null,
-  "summary": "Sculptural furniture and animal works by Claude and François-Xavier Lalanne shown at the Breuer building before the 8 December 2026 sale.",
-  "url": "https://www.sothebys.com/en/digital-catalogues/les-lalanne-beyond-imagination",
-  "source": "web",
-  "checked": "2026-12-06"
- },
- {
-  "id": "sothebys--masters-week-2027",
-  "venue_id": "sothebys",
-  "title": "Sotheby’s Masters Week preview",
-  "start_date": null,
-  "end_date": null,
-  "summary": "Free public viewing of Old Master paintings, drawings and sculpture before the winter sales.",
-  "url": "https://www.sothebys.com/en/series/masters-week",
-  "source": "web",
-  "checked": "2026-12-06",
-  "tba": "Late Jan–early Feb 2027",
-  "start_hint": "2027-01-29"
- },
- {
   "id": "sculpturecenter--in-practice-jianxin-tian",
   "venue_id": "sculpturecenter",
   "title": "In Practice: Jianxin Tian",
@@ -641,17 +617,6 @@
   "checked": "2026-12-13"
  },
  {
-  "id": "moma--hyundai-card-first-look-sheree-hovsepian",
-  "venue_id": "moma",
-  "title": "Hyundai Card First Look: Sheree Hovsepian",
-  "start_date": "2026-04-24",
-  "end_date": "2026-12-13",
-  "summary": "A focused presentation of work by Sheree Hovsepian in MoMA’s Hyundai Card First Look series; closes December 13, 2026.",
-  "url": "https://www.moma.org/calendar/exhibitions/5908",
-  "source": "web",
-  "checked": "2026-12-13"
- },
- {
   "id": "moma--the-modern-window-sofia-sinibaldi",
   "venue_id": "moma",
   "title": "The Modern Window: Sofía Sinibaldi",
@@ -784,17 +749,6 @@
   "checked": "2026-12-13"
  },
  {
-  "id": "frick--vilhelm-hammershoi-pictures-from-home",
-  "venue_id": "frick",
-  "title": "Vilhelm Hammershøi: Pictures from Home",
-  "start_date": "2027-11-11",
-  "end_date": "2028-02-14",
-  "summary": "Paintings by the Danish artist Vilhelm Hammershøi centered on domestic interiors.",
-  "url": "https://www.frick.org/exhibitions/hammershoi",
-  "source": "web",
-  "checked": "2026-12-13"
- },
- {
   "id": "morgan--a-generous-bequest",
   "venue_id": "morgan",
   "title": "A Generous Bequest",
@@ -916,39 +870,6 @@
   "checked": "2026-12-13"
  },
  {
-  "id": "zwirner--jem-perucchini-sospiro",
-  "venue_id": "zwirner",
-  "title": "Jem Perucchini: Sospiro",
-  "start_date": "2026-11-06",
-  "end_date": "2026-12-19",
-  "summary": "Paintings by Jem Perucchini at Zwirner’s Tribeca gallery, 52 Walker Street.",
-  "url": "https://www.davidzwirner.com/exhibitions/2026/jem-perucchini",
-  "source": "web",
-  "checked": "2026-12-13"
- },
- {
-  "id": "pioneer-works--finnegan-shannon-there-is-no-me-without-you",
-  "venue_id": "pioneer-works",
-  "title": "Finnegan Shannon: There is no me without you",
-  "start_date": "2026-09-12",
-  "end_date": "2026-12-20",
-  "summary": "An interactive installation in which a conveyor belt brings artworks to seated visitors, hosting rotating presentations by other artists.",
-  "url": "https://pioneerworks.org/exhibitions/finnegan-shannon-there-is-no-me-without-you",
-  "source": "web",
-  "checked": "2026-12-13"
- },
- {
-  "id": "pioneer-works--lajune-mcmillian-child-ren-of-the-bloom",
-  "venue_id": "pioneer-works",
-  "title": "LaJuné McMillian: Child/ren of the Bloom",
-  "start_date": "2026-09-12",
-  "end_date": "2026-12-20",
-  "summary": "An immersive, gesture-responsive video installation of plankton and algal blooms, with a look back at Ernst Haeckel’s marine drawings.",
-  "url": "https://pioneerworks.org/exhibitions/lajune-mcmillian-child-ren-of-the-bloom",
-  "source": "web",
-  "checked": "2026-12-13"
- },
- {
   "id": "pioneer-works--selva-aparicio-de-tot-cor-with-all-my-heart",
   "venue_id": "pioneer-works",
   "title": "Selva Aparicio: De tot Cor (With All My Heart)",
@@ -993,5 +914,16 @@
   "url": "https://www.noguchi.org/museum/calendar/current",
   "source": "web",
   "checked": "2026-12-13"
+ },
+ {
+  "id": "gagosian--georg-baselitz-meine-schule",
+  "venue_id": "gagosian",
+  "title": "Georg Baselitz: Meine Schule",
+  "start_date": "2026-11-12",
+  "end_date": "2027-01-23",
+  "summary": "A presentation of late paintings and sculptures by Georg Baselitz at Gagosian's West 24th Street gallery.",
+  "url": "https://gagosian.com/exhibitions/2026/georg-baselitz-meine-schule/",
+  "source": "web",
+  "checked": "2026-12-20"
  }
 ]
