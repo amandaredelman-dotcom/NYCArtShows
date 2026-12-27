@@ -1,6 +1,6 @@
 {
- "fingerprint": "c4a213025502dbfa9a5b54bd91c61117c58ac2163ef18fcfc27f553a6f8920df",
- "checked": "2026-12-13",
+ "fingerprint": "8191acd7acbda2b7fd0183338b2d289c0d39a188c50593dbefdc5a9d64bf45fa",
+ "checked": "2026-12-27",
  "shows": [
   {
    "key": "roy-lichtenstein-like-new",
@@ -11,6 +11,18 @@
    "dates_as_written": "Through May 10, 2027",
    "summary": "The Whitney Museum of American Art is currently showcasing Roy Lichtenstein's exhibition 'Like New' until May 2027.",
    "url": "https://whitney.org/exhibitions/lichtenstein",
+   "source": "ai",
+   "needs_check": false
+  },
+  {
+   "key": "artport-a-history-of-internet-art",
+   "title": "artport: A History of Internet Art",
+   "artists": [],
+   "start_date": null,
+   "end_date": "2027-03-28",
+   "dates_as_written": "Through Mar 28, 2027",
+   "summary": "The Whitney Museum of American Art is featuring 'artport: A History of Internet Art' until March 2027.",
+   "url": "https://whitney.org/exhibitions/artport-25",
    "source": "ai",
    "needs_check": false
   }

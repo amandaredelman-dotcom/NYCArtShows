@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-20T09:44:28+00:00",
+ "generated_at": "2026-12-27T09:34:17+00:00",
  "model": "qwen2.5:3b",
  "venues_scanned": 22,
- "show_count": 22,
+ "show_count": 26,
  "unreachable": [
   "zwirner",
-  "gagosian",
+  "christies",
   "morgan",
   "pioneer-works",
   "moma",
-  "noguchi",
-  "sothebys"
+  "noguchi"
  ],
- "needs_check": 2,
- "minutes": 13.6,
+ "needs_check": 3,
+ "minutes": 1.7,
  "venues": [
   {
    "venue": "The Met Fifth Avenue",
@@ -31,11 +30,9 @@
    "venue": "Whitney Museum of American Art",
    "id": "whitney",
    "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
-   "shows": 1,
-   "changed": false
+   "notes": [],
+   "shows": 2,
+   "changed": true
   },
   {
    "venue": "Colnaghi New York",
@@ -71,30 +68,31 @@
   {
    "venue": "Christie's Rockefeller Center",
    "id": "christies",
-   "status": "ok",
-   "notes": [
-    "page unchanged since last scan; reused results"
-   ],
+   "status": "no_shows_found",
+   "notes": [],
    "shows": 0,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "The Frick Collection",
    "id": "frick",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 6,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Solomon R. Guggenheim Museum",
    "id": "guggenheim",
    "status": "ok",
    "notes": [
-    "https://www.guggenheim.org/exhibitions: little text, retried in browser"
+    "https://www.guggenheim.org/exhibitions: little text, retried in browser",
+    "page unchanged since last scan; reused results"
    ],
    "shows": 3,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Forum Gallery",
@@ -110,11 +108,9 @@
   {
    "venue": "Gagosian",
    "id": "gagosian",
-   "status": "ai_error",
-   "notes": [
-    "https://gagosian.com/exhibitions/: AI could not read page (ReadTimeout)"
-   ],
-   "shows": 0,
+   "status": "ok",
+   "notes": [],
+   "shows": 2,
    "changed": true
   },
   {
@@ -176,20 +172,21 @@
    "venue": "MoMA PS1",
    "id": "moma-ps1",
    "status": "ok",
-   "notes": [],
+   "notes": [
+    "page unchanged since last scan; reused results"
+   ],
    "shows": 2,
-   "changed": true
+   "changed": false
   },
   {
    "venue": "Pioneer Works",
    "id": "pioneer-works",
-   "status": "unreachable",
+   "status": "no_shows_found",
    "notes": [
-    "https://pioneerworks.org/exhibitions: little text, retried in browser",
-    "https://pioneerworks.org/exhibitions: browser: TimeoutError"
+    "https://pioneerworks.org/exhibitions: little text, retried in browser"
    ],
    "shows": 0,
-   "changed": false
+   "changed": true
   },
   {
    "venue": "The Museum of Modern Art",
@@ -214,10 +211,7 @@
    "venue": "Louis K. Meisel Gallery",
    "id": "meisel",
    "status": "ok",
-   "notes": [
-    "https://meiselgallery.com/exhibitions/: HTTP 202, retried in browser",
-    "https://meiselgallery.com/exhibitions/: little text, retried in browser"
-   ],
+   "notes": [],
    "shows": 1,
    "changed": true
   },
@@ -235,9 +229,9 @@
   {
    "venue": "Sotheby's (Breuer Building)",
    "id": "sothebys",
-   "status": "no_shows_found",
+   "status": "ok",
    "notes": [],
-   "shows": 0,
+   "shows": 1,
    "changed": true
   }
  ]

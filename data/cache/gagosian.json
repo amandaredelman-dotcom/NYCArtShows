@@ -1,5 +1,30 @@
 {
- "fingerprint": "55f0945f48928f3c2f57fc4fdec993f1f17c8d1e33b2c8b40b1e51464b659afe",
- "checked": "2026-12-20",
- "shows": []
+ "fingerprint": "7684ec59908c16facf0cdb89b4e6622a7bec39a597bbe9a14ac01a26ef4d3ed8",
+ "checked": "2026-12-27",
+ "shows": [
+  {
+   "key": "friends-and-legends-the-collection-of-michael-chow",
+   "title": "Friends and Legends: The Collection of Michael Chow",
+   "artists": [],
+   "start_date": "2026-11-14",
+   "end_date": "2027-01-30",
+   "dates_as_written": "November 14, 2026 – January 30, 2027",
+   "summary": "Gagosian is showcasing 'Friends and Legends: The Collection of Michael Chow', featuring works from the private collection of the late art collector Michael Chow.",
+   "url": "https://gagosian.com/exhibitions/2026/friends-and-legends-the-collection-of-michael-chow-new-york/",
+   "source": "ai",
+   "needs_check": false
+  },
+  {
+   "key": "georg-baselitz-meine-schule",
+   "title": "Georg Baselitz: Meine Schule",
+   "artists": [],
+   "start_date": "2026-11-12",
+   "end_date": "2027-01-23",
+   "dates_as_written": "November 12, 2026 – January 23, 2027",
+   "summary": "Gagosian presents 'Georg Baselitz: Meine Schule', an exhibition of works from the artist's 'School' series.",
+   "url": "https://gagosian.com/exhibitions/2026/georg-baselitz-meine-schule/",
+   "source": "ai",
+   "needs_check": false
+  }
+ ]
 }

@@ -1,5 +1,18 @@
 {
- "fingerprint": "ed26a698506da0a976703ce0f003024e05aafdd92c05c46f3a0d0ebe6f8395e0",
- "checked": "2026-12-20",
- "shows": []
+ "fingerprint": "478358581d6a195ec68c67872723dafc081ca02a97ed32f101f8a006add81e1f",
+ "checked": "2026-12-27",
+ "shows": [
+  {
+   "key": "master-paintings-sculpture-part-i",
+   "title": "Master Paintings & Sculpture Part I",
+   "artists": [],
+   "start_date": "2027-02-04",
+   "end_date": "2027-02-04",
+   "dates_as_written": "4 February 2027–4 February 2027",
+   "summary": "Sotheby's presents Master Paintings & Sculpture Part I, featuring works from ancient Egypt to the 19th century, including a Guennol Hippopotamus and a Franz Xaver Messerschmidt sculpture.",
+   "url": "https://www.sothebys.com/en/buy/auction/2027/master-paintings-sculpture-part-i",
+   "source": "ai",
+   "needs_check": true
+  }
+ ]
 }

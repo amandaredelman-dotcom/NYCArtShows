@@ -1,19 +1,18 @@
 {
- "generated_at": "2026-12-20T09:44:28+00:00",
+ "generated_at": "2026-12-27T09:34:17+00:00",
  "model": "qwen2.5:3b",
  "venues_scanned": 22,
- "show_count": 22,
+ "show_count": 26,
  "unreachable": [
   "zwirner",
-  "gagosian",
+  "christies",
   "morgan",
   "pioneer-works",
   "moma",
-  "noguchi",
-  "sothebys"
+  "noguchi"
  ],
- "needs_check": 2,
- "minutes": 13.6,
+ "needs_check": 3,
+ "minutes": 1.7,
  "shows": [
   {
    "key": "the-holiday-show",
@@ -35,6 +34,54 @@
     "neighborhood": "Midtown",
     "address": "41 East 57th Street, New York, NY 10022",
     "subway": "N R W to 5 Av/59 St",
+    "admission": "Free",
+    "free": true
+   }
+  },
+  {
+   "key": "friends-and-legends-the-collection-of-michael-chow",
+   "title": "Friends and Legends: The Collection of Michael Chow",
+   "artists": [],
+   "start_date": "2026-11-14",
+   "end_date": "2027-01-30",
+   "dates_as_written": "November 14, 2026 – January 30, 2027",
+   "summary": "Gagosian is showcasing 'Friends and Legends: The Collection of Michael Chow', featuring works from the private collection of the late art collector Michael Chow.",
+   "url": "https://gagosian.com/exhibitions/2026/friends-and-legends-the-collection-of-michael-chow-new-york/",
+   "source": "ai",
+   "needs_check": false,
+   "id": "gagosian--friends-and-legends-the-collection-of-michael-chow",
+   "venue_id": "gagosian",
+   "venue": {
+    "name": "Gagosian",
+    "type": "Gallery",
+    "area": "Manhattan",
+    "neighborhood": "Chelsea",
+    "address": "555 West 24th Street, New York, NY 10011",
+    "subway": "C E to 23 St",
+    "admission": "Free",
+    "free": true
+   }
+  },
+  {
+   "key": "georg-baselitz-meine-schule",
+   "title": "Georg Baselitz: Meine Schule",
+   "artists": [],
+   "start_date": "2026-11-12",
+   "end_date": "2027-01-23",
+   "dates_as_written": "November 12, 2026 – January 23, 2027",
+   "summary": "Gagosian presents 'Georg Baselitz: Meine Schule', an exhibition of works from the artist's 'School' series.",
+   "url": "https://gagosian.com/exhibitions/2026/georg-baselitz-meine-schule/",
+   "source": "ai",
+   "needs_check": false,
+   "id": "gagosian--georg-baselitz-meine-schule",
+   "venue_id": "gagosian",
+   "venue": {
+    "name": "Gagosian",
+    "type": "Gallery",
+    "area": "Manhattan",
+    "neighborhood": "Chelsea",
+    "address": "555 West 24th Street, New York, NY 10011",
+    "subway": "C E to 23 St",
     "admission": "Free",
     "free": true
    }
@@ -70,7 +117,7 @@
    "start_date": "2027-04-29",
    "end_date": "2027-08-08",
    "dates_as_written": "April 29, 2027 – August 8, 2027",
-   "summary": "The Hispanic Society Museum & Library is set to host an upcoming exhibition featuring works by Wawi Navarroza from April 29, 2027 to August 8, 2027.",
+   "summary": "The Hispanic Society Museum & Library has announced an upcoming exhibition featuring works by Wawi Navarroza, set to run from April 29, 2027, to August 8, 2027.",
    "url": "https://hispanicsociety.org/exhibition/wawi-navarroza-at-the-hispanic-society/",
    "source": "ai",
    "needs_check": false,
@@ -94,7 +141,7 @@
    "start_date": "2027-01-07",
    "end_date": "2027-02-06",
    "dates_as_written": "7 January — 6 February, 2027",
-   "summary": "The Louis K. Meisel Gallery has announced an upcoming exhibition featuring Ernest Ruckle's artwork, scheduled to run from January 7 to February 6, 2027.",
+   "summary": "The Louis K. Meisel Gallery in Soho is set to host Ernest Ruckle's exhibition 'Something for Everybody' from January 7 to February 6, 2027.",
    "url": "https://www.meiselgallery.com/exhibition/something-for-everybody/",
    "source": "ai",
    "needs_check": false,
@@ -376,6 +423,30 @@
    }
   },
   {
+   "key": "master-paintings-sculpture-part-i",
+   "title": "Master Paintings & Sculpture Part I",
+   "artists": [],
+   "start_date": "2027-02-04",
+   "end_date": "2027-02-04",
+   "dates_as_written": "4 February 2027–4 February 2027",
+   "summary": "Sotheby's presents Master Paintings & Sculpture Part I, featuring works from ancient Egypt to the 19th century, including a Guennol Hippopotamus and a Franz Xaver Messerschmidt sculpture.",
+   "url": "https://www.sothebys.com/en/buy/auction/2027/master-paintings-sculpture-part-i",
+   "source": "ai",
+   "needs_check": true,
+   "id": "sothebys--master-paintings-sculpture-part-i",
+   "venue_id": "sothebys",
+   "venue": {
+    "name": "Sotheby's (Breuer Building)",
+    "type": "Auction house",
+    "area": "Manhattan",
+    "neighborhood": "Upper East Side",
+    "address": "945 Madison Avenue, New York, NY 10021",
+    "subway": "6 to 77 St",
+    "admission": "Free public previews",
+    "free": true
+   }
+  },
+  {
    "key": "filarete-founder-of-the-renaissance",
    "title": "Filarete: Founder of the Renaissance",
    "artists": [],
@@ -531,6 +602,30 @@
    "source": "ai",
    "needs_check": false,
    "id": "whitney--roy-lichtenstein-like-new",
+   "venue_id": "whitney",
+   "venue": {
+    "name": "Whitney Museum of American Art",
+    "type": "Museum",
+    "area": "Manhattan",
+    "neighborhood": "Meatpacking District",
+    "address": "99 Gansevoort Street, New York, NY 10014",
+    "subway": "A C E L to 14 St–8 Av",
+    "admission": "Ticketed",
+    "free": false
+   }
+  },
+  {
+   "key": "artport-a-history-of-internet-art",
+   "title": "artport: A History of Internet Art",
+   "artists": [],
+   "start_date": null,
+   "end_date": "2027-03-28",
+   "dates_as_written": "Through Mar 28, 2027",
+   "summary": "The Whitney Museum of American Art is featuring 'artport: A History of Internet Art' until March 2027.",
+   "url": "https://whitney.org/exhibitions/artport-25",
+   "source": "ai",
+   "needs_check": false,
+   "id": "whitney--artport-a-history-of-internet-art",
    "venue_id": "whitney",
    "venue": {
     "name": "Whitney Museum of American Art",
