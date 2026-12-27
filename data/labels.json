@@ -1606,5 +1606,19 @@
    }
   ],
   "blurb": "Hushed, grey-toned interiors of the Danish painter's Copenhagen apartment."
+ },
+ "sothebys--master-paintings-sculpture-part-i": {
+  "hide": true
+ },
+ "zwirner--on-kawara-todays": {
+  "genres": [
+   "Conceptual & installation",
+   "Minimalism"
+  ],
+  "media": [
+   "Painting"
+  ],
+  "related": [],
+  "hours": "See venue · at 537 West 20th Street"
  }
 }
